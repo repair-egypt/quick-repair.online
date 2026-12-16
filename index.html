@@ -1,980 +1,1608 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>quick-repair | مركز صيانة مستقل للأجهزة المنزلية 19387</title>
-    <meta name="description" content="quick-repair - مركز صيانة مستقل متخصص في إصلاح الغسالات والثلاجات والديب فريزر والتكييفات والبوتاجازات والسخانات بالمنزل.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        html { scroll-behavior: smooth; }
-        body { font-family: 'Cairo', sans-serif; background-color: #ffffff; color: #0f172a; overflow-x: hidden; }
-        .page-section { display: none; animation: fadeIn 0.3s ease-in-out; }
-        .page-section.active { display: block; }
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-        @keyframes callPulse {
-            0% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.65); }
-            70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(2, 132, 199, 0); }
-            100% { transform: scale(0.96); box-shadow: 0 0 0 0 rgba(2, 132, 199, 0); }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NileTimber Home | Modern Furniture Retail &amp; Wholesale Trade in Egypt</title>
+  <meta name="description" content="Shop handcrafted Damietta solid beech wood furniture in Egypt. Modern sofas, bedrooms, dining sets, and B2B wholesale supply with nationwide delivery and 0% installments." />
+  
+  <!-- Google Fonts: Fraunces (Editorial Serif) & Plus Jakarta Sans (Clean Modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            alabaster: '#FAF8F5',
+            linen: '#F2EDE4',
+            walnut: '#1E1C1A',
+            stone: '#5E5953',
+            cognac: '#B85D3B',
+            sage: '#4A5D4E',
+            brass: '#C49A5B',
+          }
         }
-        .call-pulse { animation: callPulse 2s infinite; }
-    </style>
+      }
+    }
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Custom subtle scrollbar & transitions */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F5;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5CEC2;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B85D3B;
+    }
+    .page-transition {
+      animation: fadeSlideIn 0.28s ease-out forwards;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
 </head>
-<body class="antialiased flex flex-col min-h-screen">
+<body class="bg-alabaster text-walnut font-sans antialiased selection:bg-cognac selection:text-white flex flex-col min-h-screen">
 
-    <!-- Top Strip -->
-    <div class="text-white text-xs sm:text-sm py-2 px-4" style="background-color: #1e293b;">
-        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-            <span class="flex items-center gap-2 text-slate-200">
-                <i class="fa-solid fa-headset" style="color: #0284c7;"></i>
-                <span>خدمة صيانة منزلية فورية في القاهرة والجيزة و6 أكتوبر والعاشر من رمضان والعبور</span>
-            </span>
-            <a href="tel:19387" class="inline-flex items-center gap-1.5 font-black px-3.5 py-1 rounded-full text-slate-950 transition" style="background-color: #0284c7;">
-                <i class="fa-solid fa-phone-volume"></i>
-                <span>اتصل الآن: 19387</span>
-            </a>
+  <!-- Top Utility Bar (Transparent Egyptian Retail & Trade Info) -->
+  <div class="bg-walnut text-alabaster text-xs py-2.5 px-4 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 text-center sm:text-left">
+      <div class="flex items-center space-x-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-brass"></span>
+        <span>Damietta Craftsmanship • Nationwide Delivery Across All 27 Egyptian Governorates</span>
+      </div>
+      <div class="flex items-center space-x-4 text-alabaster/80">
+        <span>0% Installments (ValU, CIB, NBE)</span>
+        <span class="hidden md:inline">|</span>
+        <button onclick="navigateTo('trade')" class="hidden md:inline text-brass hover:text-white font-semibold underline transition">
+          B2B &amp; Wholesale Portal &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-stone/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Brand Logo -->
+        <button onclick="navigateTo('home')" class="flex items-center space-x-3 text-left group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-walnut text-brass flex items-center justify-center shadow-sm group-hover:bg-cognac group-hover:text-white transition duration-300">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 20h18" />
+              <path d="M5 20v-7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7" />
+              <path d="M7 11V7a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v4" />
+              <path d="M5 15h14" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-serif text-xl sm:text-2xl font-bold tracking-tight text-walnut block leading-none">NileTimber</span>
+            <span class="text-[10px] uppercase tracking-[0.22em] text-stone font-semibold block mt-1">Egypt Furniture Trade</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">Home</button>
+          <button onclick="navigateTo('shop')" data-nav="shop" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">Shop Catalog</button>
+          <button onclick="navigateTo('trade')" data-nav="trade" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">Trade &amp; Wholesale</button>
+          <button onclick="navigateTo('showrooms')" data-nav="showrooms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">Showrooms &amp; Delivery</button>
+          <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">About &amp; Contact</button>
+          <button onclick="navigateTo('legal')" data-nav="legal" class="nav-link px-3.5 py-2 rounded-xl text-sm font-medium transition">Privacy &amp; Policies</button>
+        </nav>
+
+        <!-- Right Controls: Cart & Mobile Menu -->
+        <div class="flex items-center space-x-2.5">
+          <button onclick="toggleCartDrawer(true)" aria-label="Open Shopping Cart" class="relative inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl bg-linen hover:bg-walnut hover:text-white text-walnut border border-stone/15 text-sm font-semibold transition">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Cart</span>
+            <span id="cart-badge" class="inline-flex items-center justify-center px-2 py-0.5 text-xs font-bold rounded-full bg-cognac text-white">0</span>
+          </button>
+
+          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-stone/20 text-walnut hover:bg-linen transition">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
         </div>
+      </div>
     </div>
 
-    <!-- Main Sticky Header -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo -->
-                <div onclick="navigateTo('home')" class="flex items-center gap-3 cursor-pointer">
-                    <div class="w-11 h-11 rounded-2xl flex items-center justify-center text-white shadow-md" style="background-color: #ea580c;">
-                        <i class="fa-solid fa-screwdriver-wrench text-xl"></i>
-                    </div>
-                    <div>
-                        <span class="block text-lg sm:text-xl font-black text-slate-900 leading-tight" dir="ltr">quick-repair</span>
-                        <span class="block text-[11px] font-bold text-slate-500">مركز صيانة مستقل للأجهزة المنزلية</span>
-                    </div>
-                </div>
-
-                <!-- Desktop Nav -->
-                <nav class="hidden lg:flex items-center gap-1.5">
-                    <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-white transition" style="background-color: #ea580c;">الرئيسية</button>
-                    <button onclick="navigateTo('brands')" data-nav="brands" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">صيانة جميع الماركات</button>
-                    <button onclick="navigateTo('about')" data-nav="about" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">من نحن</button>
-                    <button onclick="navigateTo('contact')" data-nav="contact" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">اتصل بنا</button>
-                    <button onclick="navigateTo('privacy')" data-nav="privacy" class="nav-btn px-4 py-2.5 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 transition">سياسة الخصوصية</button>
-                </nav>
-
-                <!-- Direct Call & Mobile Toggle -->
-                <div class="flex items-center gap-2.5">
-                    <a href="tel:19387" class="hidden sm:flex items-center gap-2 text-white font-black px-4 py-2.5 rounded-2xl shadow-md transition" style="background-color: #ea580c;">
-                        <i class="fa-solid fa-phone-volume"></i>
-                        <span class="text-lg tracking-wider">19387</span>
-                    </a>
-                    <button onclick="toggleMobileMenu()" class="lg:hidden p-3 rounded-xl text-slate-700 hover:bg-slate-100 border border-slate-200" aria-label="القائمة">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl">
-            <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-white flex items-center justify-between" style="background-color: #ea580c;">
-                <span>الرئيسية</span><i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('brands'); toggleMobileMenu()" data-nav="brands" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span>صيانة جميع الماركات</span><i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('about'); toggleMobileMenu()" data-nav="about" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span>من نحن</span><i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('contact'); toggleMobileMenu()" data-nav="contact" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span>اتصل بنا</span><i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <button onclick="navigateTo('privacy'); toggleMobileMenu()" data-nav="privacy" class="mobile-nav-btn w-full text-right px-4 py-3 rounded-xl font-bold text-sm text-slate-700 hover:bg-slate-100 flex items-center justify-between">
-                <span>سياسة الخصوصية</span><i class="fa-solid fa-chevron-left text-xs"></i>
-            </button>
-            <a href="tel:19387" class="w-full flex items-center justify-center gap-2 text-white font-black py-3.5 rounded-xl shadow-md mt-2" style="background-color: #1e293b;">
-                <i class="fa-solid fa-phone-volume"></i>
-                <span>اتصل بالخط الساخن: 19387</span>
-            </a>
-        </div>
-    </header>
-
-    <!-- Custom Toast Message (No alert()) -->
-    <div id="toast-box" class="fixed top-24 left-1/2 transform -translate-x-1/2 z-50 hidden max-w-md w-[92%]">
-        <div id="toast-content" class="bg-red-600 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3">
-            <i id="toast-icon" class="fa-solid fa-circle-exclamation text-2xl"></i>
-            <p id="toast-message" class="text-sm font-bold leading-relaxed"></p>
-        </div>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-alabaster border-b border-stone/15 px-4 pt-2 pb-6 space-y-1 shadow-lg">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">Home</button>
+      <button onclick="navigateTo('shop'); toggleMobileMenu()" data-nav="shop" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">Shop Furniture Catalog</button>
+      <button onclick="navigateTo('trade'); toggleMobileMenu()" data-nav="trade" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">B2B &amp; Wholesale Trade</button>
+      <button onclick="navigateTo('showrooms'); toggleMobileMenu()" data-nav="showrooms" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">Showrooms &amp; Egypt Delivery</button>
+      <button onclick="navigateTo('about'); toggleMobileMenu()" data-nav="about" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">About Us &amp; Contact</button>
+      <button onclick="navigateTo('legal'); toggleMobileMenu()" data-nav="legal" class="mobile-nav-link block w-full text-left px-4 py-3 rounded-xl text-sm font-medium">Privacy Policy, Terms &amp; Returns</button>
     </div>
+  </header>
 
-    <!-- MAIN CONTENT -->
-    <main class="flex-grow">
-
-        <!-- ==================== PAGE 1: HOME ==================== -->
-        <section id="page-home" class="page-section active">
-
-            <!-- SECTION 1: HERO -->
-            
-                <div class="border-b" style="background: linear-gradient(160deg, #fff7ed 0%, #ffffff 90%); border-color: #fed7aa;">
-                    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                            <div class="lg:col-span-6 space-y-5 text-center lg:text-right">
-                                <span class="inline-block text-xs font-black px-4 py-1.5 rounded-xl text-white shadow-sm" style="background-color: #ea580c;">إصلاح عاجل في نفس اليوم بدون نقل الأجهزة</span>
-                                <h1 class="text-4xl sm:text-6xl font-black text-slate-900" dir="ltr">quick-repair</h1>
-                                <h2 class="text-lg sm:text-2xl font-extrabold text-slate-800">تدخل سريع لإصلاح أعطال التبريد والغسيل والتسخين بالمنزل</h2>
-                                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">تعطل الثلاجة أو الغسالة لا يحتمل التأجيل؛ فريق quick-repair جاهز للتحرك الفوري وإنجاز الصيانة من الزيارة الأولى بقطع غيار عالية الجودة.</p>
-                                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
-                                    <a href="tel:19387" class="flex items-center gap-3 text-white font-black text-xl px-8 py-4 rounded-2xl shadow-lg transition" style="background-color: #ea580c;">
-                                        <i class="fa-solid fa-phone-volume"></i>
-                                        <span>الخط الساخن: <span class="text-2xl">19387</span></span>
-                                    </a>
-                                    <a href="#booking-form-section" class="flex items-center gap-2 bg-white text-slate-900 font-extrabold px-6 py-4 rounded-2xl border-2 transition" style="border-color: #ea580c;">
-                                        <span>نموذج الحجز السريع</span>
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="lg:col-span-6 grid grid-cols-3 gap-3">
-                                <div onclick="selectApplianceAndScroll('غسالة ملابس')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="48" y="18" width="84" height="114" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="48" y1="40" x2="132" y2="40" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="56" y="25" width="22" height="9" rx="2" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <circle cx="94" cy="29.5" r="4" fill="#ea580c"/>
-                    <circle cx="107" cy="29.5" r="2.5" fill="#94a3b8"/>
-                    <circle cx="117" cy="29.5" r="2.5" fill="#94a3b8"/>
-                    <circle cx="90" cy="84" r="28" fill="#f8fafc" stroke="#1e293b" stroke-width="3"/>
-                    <circle cx="90" cy="84" r="21" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
-                    <path d="M72 86C78 81 84 91 90 86C96 81 102 91 108 86V95C108 100 100 104 90 104C80 104 72 100 72 95V86Z" fill="#ea580c" fill-opacity="0.35"/>
-                    <circle cx="83" cy="76" r="2.5" fill="#ffffff"/>
-                    <circle cx="96" cy="73" r="2" fill="#ffffff"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">غسالات</span>
-                                </div>
-                                <div onclick="selectApplianceAndScroll('ثلاجة')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="54" y="16" width="72" height="118" rx="9" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="90" y1="16" x2="90" y2="134" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="65" y="42" width="14" height="22" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
-                    <rect x="83" y="48" width="3" height="28" rx="1.5" fill="#ea580c"/>
-                    <rect x="94" y="48" width="3" height="28" rx="1.5" fill="#ea580c"/>
-                    <circle cx="72" cy="30" r="2.5" fill="#ea580c"/>
-                    <path d="M107 34V46M101 40H113M103 36L111 44M111 36L103 44" stroke="#ea580c" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">ثلاجات</span>
-                                </div>
-                                <div onclick="selectApplianceAndScroll('ديب فريزر')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="38" y="34" width="104" height="92" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="35" y="26" width="110" height="14" rx="5" fill="#ea580c" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="78" y="31" width="24" height="4" rx="2" fill="#ffffff"/>
-                    <rect x="50" y="52" width="26" height="10" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <path d="M118 68V86M109 77H127M112 71L124 83M124 71L112 83" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
-                    <line x1="48" y1="126" x2="48" y2="133" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                    <line x1="132" y1="126" x2="132" y2="133" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">ديب فريزر</span>
-                                </div>
-                                <div onclick="selectApplianceAndScroll('تكييف')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="30" y="28" width="120" height="46" rx="11" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="42" y="58" width="96" height="8" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <rect x="116" y="37" width="22" height="9" rx="2.5" fill="#1e293b"/>
-                    <circle cx="122" cy="41.5" r="2" fill="#10b981"/>
-                    <path d="M55 76C52 88 58 96 53 108" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                    <path d="M90 76C87 90 93 98 88 112" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                    <path d="M125 76C122 88 128 96 123 108" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">تكييفات</span>
-                                </div>
-                                <div onclick="selectApplianceAndScroll('بوتاجاز')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="44" y="24" width="92" height="108" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="44" y1="46" x2="136" y2="46" stroke="#1e293b" stroke-width="2.5"/>
-                    <circle cx="60" cy="35" r="3.5" fill="#ea580c"/>
-                    <circle cx="74" cy="35" r="3.5" fill="#ea580c"/>
-                    <rect x="84" y="31" width="14" height="8" rx="2" fill="#1e293b"/>
-                    <circle cx="108" cy="35" r="3.5" fill="#ea580c"/>
-                    <circle cx="122" cy="35" r="3.5" fill="#ea580c"/>
-                    <rect x="56" y="58" width="68" height="48" rx="6" fill="#1e293b"/>
-                    <rect x="62" y="64" width="56" height="36" rx="4" fill="#ea580c" fill-opacity="0.25"/>
-                    <line x1="60" y1="53" x2="120" y2="53" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M62 24V18M76 24V18M104 24V18M118 24V18" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">بوتاجازات</span>
-                                </div>
-                                <div onclick="selectApplianceAndScroll('سخان')" class="bg-white p-3 rounded-2xl border shadow-sm hover:shadow-md cursor-pointer text-center" style="border-color: #fed7aa;">
-                                    
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="58" y="18" width="64" height="106" rx="14" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="76" y="42" width="28" height="18" rx="4" fill="#1e293b"/>
-                    <text x="90" y="54" fill="#ffffff" font-size="9" font-weight="bold" text-anchor="middle">45°C</text>
-                    <circle cx="78" cy="76" r="4.5" fill="#ea580c"/>
-                    <circle cx="102" cy="76" r="4.5" fill="#ea580c"/>
-                    <path d="M90 92C90 92 96 98 96 102C96 105.3 93.3 108 90 108C86.7 108 84 105.3 84 102C84 98 90 92 90 92Z" fill="#ea580c"/>
-                    <line x1="76" y1="124" x2="76" y2="134" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
-                    <line x1="104" y1="124" x2="104" y2="134" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                                    <span class="block text-xs font-black text-slate-900 mt-1">سخانات</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            <!-- SECTION 2 (TOP OF PAGE): MAINTENANCE BOOKING FORM -->
-            <div id="booking-form-section" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 my-8 relative z-20">
-                <div class="bg-white rounded-3xl shadow-xl border-2 overflow-hidden" style="border-color: #fed7aa;">
-                    <div class="px-6 py-5 text-white flex flex-col sm:flex-row items-center justify-between gap-2" style="background-color: #1e293b;">
-                        <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-2xl flex items-center justify-center text-xl text-slate-950 shadow" style="background-color: #0284c7;">
-                                <i class="fa-solid fa-calendar-check"></i>
-                            </div>
-                            <div>
-                                <h2 class="text-lg sm:text-xl font-black">نموذج حجز موعد صيانة منزلية</h2>
-                                <p class="text-xs text-slate-300">أدخل بيانات جهازك وسيتم تحويل الطلب مباشرة لتأكيد الزيارة</p>
-                            </div>
-                        </div>
-                        <span class="bg-white/10 text-xs font-bold px-3.5 py-1.5 rounded-full">خدمة منزلية في نفس اليوم</span>
-                    </div>
-
-                    <form id="maintenanceForm" onsubmit="submitToWhatsApp(event)" class="p-6 sm:p-8 space-y-5">
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                            <div>
-                                <label for="customerName" class="block text-sm font-bold text-slate-700 mb-1.5">الاسم بالكامل <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-user"></i></span>
-                                    <input type="text" id="customerName" required placeholder="أدخل اسمك بالكامل" class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="customerPhone" class="block text-sm font-bold text-slate-700 mb-1.5">رقم الهاتف <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-mobile-screen-button"></i></span>
-                                    <input type="tel" id="customerPhone" required placeholder="مثال: 010xxxxxxxx" dir="ltr" class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold text-right focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="customerAddress" class="block text-sm font-bold text-slate-700 mb-1.5">العنوان / المنطقة <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-location-dot"></i></span>
-                                    <input type="text" id="customerAddress" required placeholder="القاهرة / الجيزة / أكتوبر / العاشر..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                            <div>
-                                <label for="applianceType" class="block text-sm font-bold text-slate-700 mb-1.5">نوع الجهاز <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-plug"></i></span>
-                                    <select id="applianceType" required class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-bold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                        <option value="غسالة ملابس">غسالة ملابس</option>
-                                        <option value="ثلاجة">ثلاجة</option>
-                                        <option value="ديب فريزر">ديب فريزر</option>
-                                        <option value="تكييف">تكييف</option>
-                                        <option value="بوتاجاز">بوتاجاز</option>
-                                        <option value="سخان">سخان</option>
-                                        <option value="غسالة أطباق">غسالة أطباق</option>
-                                        <option value="ميكروويف">ميكروويف</option>
-                                    </select>
-                                </div>
-                            </div>
-
-                            <!-- Free-Text Brand Input -->
-                            <div>
-                                <label for="applianceBrand" class="block text-sm font-bold text-slate-700 mb-1.5">ماركة الجهاز <span class="text-red-600">*</span></label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-tag"></i></span>
-                                    <input type="text" id="applianceBrand" required placeholder="اكتب ماركة الجهاز بنفسك..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label for="faultDescription" class="block text-sm font-bold text-slate-700 mb-1.5">وصف العطل</label>
-                                <div class="relative">
-                                    <span class="absolute inset-y-0 right-0 flex items-center pr-3.5 text-slate-400"><i class="fa-solid fa-comment-medical"></i></span>
-                                    <input type="text" id="faultDescription" placeholder="مثال: لا تبرد / تسريب مياه / لا تعصر..." class="w-full pr-10 pl-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-semibold focus:outline-none focus:ring-2 focus:bg-white transition">
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                            <p class="text-xs text-slate-500 flex items-center gap-1.5">
-                                <i class="fa-solid fa-lock text-emerald-600"></i>
-                                <span>بياناتك سرية وتُستخدم فقط لتنسيق زيارة الفني لمنزلك.</span>
-                            </p>
-                            <button type="submit" class="w-full sm:w-auto flex items-center justify-center gap-3 text-white font-black text-base sm:text-lg px-9 py-4 rounded-2xl shadow-lg transition transform hover:-translate-y-0.5 cursor-pointer" style="background-color: #ea580c;">
-                                <i class="fa-solid fa-calendar-check text-lg"></i>
-                                <span>حجز موعد</span>
-                            </button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-
-            <!-- SECTION 3: APPLIANCES GALLERY WITH EMBEDDED VECTOR ILLUSTRATIONS -->
-            <div class="py-12 border-t border-slate-200" style="background-color: #fff7ed;">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="flex flex-col md:flex-row justify-between items-center mb-10 gap-4">
-                        <div class="text-center md:text-right">
-                            <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-white border" style="color: #c2410c; border-color: #fed7aa;">أقسام الصيانة المتوفرة</span>
-                            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">الأجهزة المنزلية التي نقوم بصيانتها بالمنزل</h2>
-                            <p class="text-sm text-slate-600 mt-1">اضغط على صورة الجهاز لتحديد نوعه مباشرة في نموذج الحجز</p>
-                        </div>
-                        <button onclick="navigateTo('brands')" class="text-white font-bold px-6 py-3 rounded-xl shadow transition flex items-center gap-2 cursor-pointer" style="background-color: #1e293b;">
-                            <span>صيانة جميع الماركات</span>
-                            <i class="fa-solid fa-arrow-left"></i>
-                        </button>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                        
-                        <div onclick="selectApplianceAndScroll('غسالة ملابس')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="48" y="18" width="84" height="114" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="48" y1="40" x2="132" y2="40" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="56" y="25" width="22" height="9" rx="2" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <circle cx="94" cy="29.5" r="4" fill="#ea580c"/>
-                    <circle cx="107" cy="29.5" r="2.5" fill="#94a3b8"/>
-                    <circle cx="117" cy="29.5" r="2.5" fill="#94a3b8"/>
-                    <circle cx="90" cy="84" r="28" fill="#f8fafc" stroke="#1e293b" stroke-width="3"/>
-                    <circle cx="90" cy="84" r="21" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
-                    <path d="M72 86C78 81 84 91 90 86C96 81 102 91 108 86V95C108 100 100 104 90 104C80 104 72 100 72 95V86Z" fill="#ea580c" fill-opacity="0.35"/>
-                    <circle cx="83" cy="76" r="2.5" fill="#ffffff"/>
-                    <circle cx="96" cy="73" r="2" fill="#ffffff"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة غسالات ملابس</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">أوتوماتيك وفوق أوتوماتيك، حل مشاكل العصر والصرف والكارتات والبلي.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('ثلاجة')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="54" y="16" width="72" height="118" rx="9" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="90" y1="16" x2="90" y2="134" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="65" y="42" width="14" height="22" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8"/>
-                    <rect x="83" y="48" width="3" height="28" rx="1.5" fill="#ea580c"/>
-                    <rect x="94" y="48" width="3" height="28" rx="1.5" fill="#ea580c"/>
-                    <circle cx="72" cy="30" r="2.5" fill="#ea580c"/>
-                    <path d="M107 34V46M101 40H113M103 36L111 44M111 36L103 44" stroke="#ea580c" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة ثلاجات</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">نوفروست وديجيتال، شحن فريون، تغيير مواتير وحساسات التبريد.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('ديب فريزر')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="38" y="34" width="104" height="92" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="35" y="26" width="110" height="14" rx="5" fill="#ea580c" stroke="#1e293b" stroke-width="2.5"/>
-                    <rect x="78" y="31" width="24" height="4" rx="2" fill="#ffffff"/>
-                    <rect x="50" y="52" width="26" height="10" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <path d="M118 68V86M109 77H127M112 71L124 83M124 71L112 83" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
-                    <line x1="48" y1="126" x2="48" y2="133" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                    <line x1="132" y1="126" x2="132" y2="133" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة ديب فريزر</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">أفقي ورأسي أدراج، معالجة ضعف التجميد وتراكم الثلج.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('تكييف')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="30" y="28" width="120" height="46" rx="11" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="42" y="58" width="96" height="8" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <rect x="116" y="37" width="22" height="9" rx="2.5" fill="#1e293b"/>
-                    <circle cx="122" cy="41.5" r="2" fill="#10b981"/>
-                    <path d="M55 76C52 88 58 96 53 108" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                    <path d="M90 76C87 90 93 98 88 112" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                    <path d="M125 76C122 88 128 96 123 108" stroke="#ea580c" stroke-width="2.5" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة تكييفات</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">سبليت وشباك ومركزي، شحن فريون وتنظيف الوحدات وإصلاح الكارتة.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('بوتاجاز')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="44" y="24" width="92" height="108" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <line x1="44" y1="46" x2="136" y2="46" stroke="#1e293b" stroke-width="2.5"/>
-                    <circle cx="60" cy="35" r="3.5" fill="#ea580c"/>
-                    <circle cx="74" cy="35" r="3.5" fill="#ea580c"/>
-                    <rect x="84" y="31" width="14" height="8" rx="2" fill="#1e293b"/>
-                    <circle cx="108" cy="35" r="3.5" fill="#ea580c"/>
-                    <circle cx="122" cy="35" r="3.5" fill="#ea580c"/>
-                    <rect x="56" y="58" width="68" height="48" rx="6" fill="#1e293b"/>
-                    <rect x="62" y="64" width="56" height="36" rx="4" fill="#ea580c" fill-opacity="0.25"/>
-                    <line x1="60" y1="53" x2="120" y2="53" stroke="#ea580c" stroke-width="3" stroke-linecap="round"/>
-                    <path d="M62 24V18M76 24V18M104 24V18M118 24V18" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة بوتاجازات وأفران</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">تسليك وتغيير فواني، الإشعال الذاتي، صمامات الأمان والأفران.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('سخان')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="58" y="18" width="64" height="106" rx="14" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="76" y="42" width="28" height="18" rx="4" fill="#1e293b"/>
-                    <text x="90" y="54" fill="#ffffff" font-size="9" font-weight="bold" text-anchor="middle">45°C</text>
-                    <circle cx="78" cy="76" r="4.5" fill="#ea580c"/>
-                    <circle cx="102" cy="76" r="4.5" fill="#ea580c"/>
-                    <path d="M90 92C90 92 96 98 96 102C96 105.3 93.3 108 90 108C86.7 108 84 105.3 84 102C84 98 90 92 90 92Z" fill="#ea580c"/>
-                    <line x1="76" y1="124" x2="76" y2="134" stroke="#ef4444" stroke-width="3" stroke-linecap="round"/>
-                    <line x1="104" y1="124" x2="104" y2="134" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة سخانات</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">غاز وكهرباء، تغيير رداخ وسويتش وهيتر وثرموستات بأمان تام.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('غسالة أطباق')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="46" y="18" width="88" height="114" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="46" y="18" width="88" height="22" rx="8" fill="#1e293b"/>
-                    <rect x="76" y="25" width="28" height="8" rx="2" fill="#ea580c"/>
-                    <circle cx="58" cy="29" r="2.5" fill="#ffffff"/>
-                    <circle cx="122" cy="29" r="2.5" fill="#10b981"/>
-                    <rect x="56" y="50" width="68" height="72" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <circle cx="75" cy="72" r="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
-                    <circle cx="105" cy="72" r="10" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
-                    <rect x="66" y="94" width="14" height="18" rx="2" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
-                    <rect x="100" y="94" width="14" height="18" rx="2" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة غسالات أطباق</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">إصلاح تسخين المياه، طلمبات الطرد، الرشاشات ولوحات التحكم.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                        <div onclick="selectApplianceAndScroll('ميكروويف')" class="bg-white rounded-3xl p-5 shadow-sm hover:shadow-xl border border-slate-200/80 cursor-pointer transition transform hover:-translate-y-1 flex flex-col justify-between">
-                            <div>
-                                
-                <svg viewBox="0 0 180 150" class="w-full h-36 mx-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="20" y="10" width="140" height="130" rx="18" fill="#fff7ed"/>
-                    <rect x="32" y="34" width="116" height="78" rx="10" fill="#ffffff" stroke="#1e293b" stroke-width="3"/>
-                    <rect x="42" y="44" width="68" height="58" rx="6" fill="#1e293b"/>
-                    <rect x="48" y="50" width="56" height="46" rx="4" fill="#ea580c" fill-opacity="0.3"/>
-                    <rect x="118" y="46" width="22" height="14" rx="3" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-                    <circle cx="124" cy="72" r="3" fill="#ea580c"/>
-                    <circle cx="134" cy="72" r="3" fill="#ea580c"/>
-                    <circle cx="129" cy="90" r="6" fill="#1e293b"/>
-                    <line x1="48" y1="112" x2="48" y2="118" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                    <line x1="132" y1="112" x2="132" y2="118" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
-                </svg>
-                                <h3 class="text-lg font-black text-slate-900 mt-3 text-center">صيانة ميكروويف</h3>
-                                <p class="text-xs text-slate-600 leading-relaxed mt-1.5 text-center">إصلاح التسخين، لوحة الأزرار، الماجنترون وطبق الدوران.</p>
-                            </div>
-                            <div class="mt-4 pt-3 border-t border-slate-100 text-center">
-                                <span class="text-xs font-extrabold inline-flex items-center gap-1" style="color: #ea580c;">
-                                    <span>احجز صيانة الآن</span>
-                                    <i class="fa-solid fa-arrow-left text-[10px]"></i>
-                                </span>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-
-            <!-- SECTION 4: WHY CHOOSE US -->
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-                <div class="text-center max-w-3xl mx-auto mb-10">
-                    <h2 class="text-2xl sm:text-3xl font-black text-slate-900">مزايا الخدمة المنزلية في quick-repair</h2>
-                    <div class="w-20 h-1.5 mx-auto mt-3 rounded-full" style="background-color: #ea580c;"></div>
-                </div>
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-truck-fast"></i></div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">وصول سريع للمنزل</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">فرق فنية متنقلة تغطي القاهرة والجيزة والمدن الجديدة في نفس يوم البلاغ.</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">قطع غيار عالية الجودة</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">نوفر قطع غيار متوافقة وعالية الكفاءة لإطالة عمر الجهاز واستقرار أدائه.</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-file-shield"></i></div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">ضمان مكتوب على الصيانة</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">تستلم إيصالاً وضماناً مكتوباً يوضح تفاصيل الإصلاح وقطع الغيار المستبدلة.</p>
-                    </div>
-                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-slate-200">
-                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl mb-4" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-microchip"></i></div>
-                        <h3 class="text-lg font-extrabold text-slate-900 mb-2">فحص وتشخيص دقيق</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">أجهزة قياس حديثة لتشخيص الأعطال الإلكترونية والميكانيكية بدقة.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== PAGE 2: ALL BRANDS ==================== -->
-        <section id="page-brands" class="page-section">
-            <div class="py-12 px-4 text-white" style="background-color: #1e293b;">
-                <div class="max-w-5xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black">صيانة جميع الماركات</h2>
-                    <p class="text-slate-300 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-                        بصفتنا مركز صيانة مستقل، نقدم خدمات الفحص والإصلاح المنزلي لجميع ماركات الأجهزة المنزلية خارج الضمان: كريازي، توشيبا، وايت بوينت، وايت ويل، شارب، الكتروستار، يونيفرسال، فريش، يونيون اير، سيمنس، وجولدي في القاهرة والجيزة و6 أكتوبر والعاشر من رمضان والعبور.
-                    </p>
-                </div>
-            </div>
-
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div id="brands-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-            </div>
-        </section>
-
-        <!-- ==================== PAGE 3: ABOUT US ==================== -->
-        <section id="page-about" class="page-section">
-            <div class="py-12 px-4 text-white" style="background-color: #1e293b;">
-                <div class="max-w-4xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black">من نحن</h2>
-                    <p class="text-slate-300 text-sm sm:text-base">تعرف على quick-repair ومعايير العمل والشفافية لدينا.</p>
-                </div>
-            </div>
-
-            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
-                <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-5">
-                    <h3 class="text-2xl font-black text-slate-900">نبذة عن quick-repair</h3>
-                    <p class="text-slate-700 leading-relaxed text-base">تأسس مركز quick-repair ليكون الحل العملي والسريع للأسر التي تبحث عن فني محترف لإصلاح الأجهزة المنزلية خارج الضمان دون تأخير.</p>
-                    <p class="text-slate-700 leading-relaxed text-base">نحرص على الالتزام بالمواعيد المحددة وتقديم ضمان مكتوب على كافة أعمال الصيانة وقطع الغيار المستبدلة.</p>
-                </div>
-
-                <div class="bg-amber-50 border-r-4 border-amber-500 rounded-2xl p-6 sm:p-8 shadow-sm">
-                    <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-2xl shrink-0">
-                            <i class="fa-solid fa-scale-balanced"></i>
-                        </div>
-                        <div class="space-y-2">
-                            <h4 class="text-lg font-black text-amber-950">إقرار الاستقلالية وإخلاء المسؤولية</h4>
-                            <p class="text-sm sm:text-base text-amber-950 leading-relaxed font-semibold">
-                                تنويه هام: نحن مركز صيانة مستقل متخصص في إصلاح وصيانة الأجهزة المنزلية خارج الضمان، ولسنا وكلاء أو ممثلين لأي شركة مصنّعة أو علامة تجارية.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== PAGE 4: CONTACT US ==================== -->
-        <section id="page-contact" class="page-section">
-            <div class="py-12 px-4 text-white" style="background-color: #1e293b;">
-                <div class="max-w-4xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black">اتصل بنا</h2>
-                    <p class="text-slate-300 text-sm sm:text-base">تواصل معنا مباشرة عبر الخط الساخن أو أرقام الموبايل لحجز موعد الصيانة.</p>
-                </div>
-            </div>
-
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-8">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-white rounded-3xl p-8 shadow-sm border-2 flex flex-col justify-between" style="border-color: #fed7aa;">
-                        <div>
-                            <span class="inline-block text-xs font-extrabold px-3.5 py-1 rounded-full mb-4" style="background-color: #fff7ed; color: #c2410c;">الخط الساخن الموحد</span>
-                            <h3 class="text-2xl font-black text-slate-900 mb-2">اتصل الآن لطلب الصيانة المنزلية</h3>
-                            <p class="text-slate-600 text-sm mb-6">استقبال البلاغات وتوجيه أقرب وحدة فنية لمنزلك طوال أيام الأسبوع.</p>
-                        </div>
-                        <a href="tel:19387" class="text-white font-black text-3xl sm:text-4xl py-4 px-6 rounded-2xl text-center shadow-lg transition flex items-center justify-center gap-3" style="background-color: #ea580c;">
-                            <i class="fa-solid fa-phone-volume"></i>
-                            <span class="tracking-wider">19387</span>
-                        </a>
-                    </div>
-
-                    <div class="bg-white rounded-3xl p-8 shadow-sm border border-slate-200 flex flex-col justify-between">
-                        <div>
-                            <span class="inline-block bg-slate-100 text-slate-800 text-xs font-extrabold px-3.5 py-1 rounded-full mb-4">نطاق الخدمة المنزلية</span>
-                            <h3 class="text-2xl font-black text-slate-900 mb-2">تغطية شاملة لجميع الأحياء</h3>
-                            <p class="text-slate-600 text-sm mb-6">نغطي القاهرة الكبرى، الجيزة، مدينة 6 أكتوبر، الشيخ زايد، العاشر من رمضان، ومدينة العبور.</p>
-                        </div>
-                        <button onclick="navigateTo('home')" class="bg-slate-900 hover:bg-slate-800 text-white font-black text-lg py-4 px-6 rounded-2xl text-center shadow transition cursor-pointer">
-                            الانتقال لنموذج الحجز بالصفحة الرئيسية
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Direct Mobile Numbers -->
-                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200">
-                    <h3 class="text-xl font-black text-slate-900 mb-6 flex items-center gap-2">
-                        <i class="fa-solid fa-mobile-retro" style="color: #ea580c;"></i>
-                        <span>أرقام الموبايل المباشرة لخدمة العملاء</span>
-                    </h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                        <a href="tel:01035703366" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01035703366</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01226439866" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01226439866</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01227435877" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01227435877</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                        <a href="tel:01035604477" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-900 hover:text-white border border-slate-200 transition">
-                            <div class="flex items-center gap-3">
-                                <span class="w-10 h-10 rounded-xl flex items-center justify-center" style="background-color: #fff7ed; color: #ea580c;"><i class="fa-solid fa-phone"></i></span>
-                                <span class="font-extrabold text-base" dir="ltr">01035604477</span>
-                            </div>
-                            <span class="text-xs font-bold opacity-75">اتصال</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== PAGE 5: PRIVACY POLICY ==================== -->
-        <section id="page-privacy" class="page-section">
-            <div class="py-12 px-4 text-white" style="background-color: #1e293b;">
-                <div class="max-w-4xl mx-auto text-center space-y-3">
-                    <h2 class="text-2xl sm:text-4xl font-black">سياسة الخصوصية</h2>
-                    <p class="text-slate-300 text-sm sm:text-base">نلتزم بحماية بيانات العملاء وسريتها التامة.</p>
-                </div>
-            </div>
-
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-sm border border-slate-200 space-y-6 text-slate-700 leading-relaxed">
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black text-slate-900">1. حماية البيانات الشخصية</h3>
-                        <p class="text-sm sm:text-base">يلتزم <strong>quick-repair</strong> بالحفاظ على سرية جميع البيانات التي يقوم العميل بإدخالها في نموذج طلب الصيانة، وعدم استخدامها إلا لغرض التواصل وتنفيذ خدمة الإصلاح بالمنزل.</p>
-                    </div>
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black text-slate-900">2. عدم مشاركة المعلومات</h3>
-                        <p class="text-sm sm:text-base">لا نقوم ببيع أو مشاركة أرقام الهواتف أو العناوين مع أي جهات خارجية أو تسويقية تحت أي ظرف.</p>
-                    </div>
-                    <div class="space-y-2">
-                        <h3 class="text-xl font-black text-slate-900">3. التواصل المباشر</h3>
-                        <p class="text-sm sm:text-base">لأي استفسار بخصوص بياناتك، يمكنك الاتصال بنا مباشرة على الرقم 19387.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- ==================== FOOTER WITH MANDATORY INDEPENDENT DISCLAIMER ==================== -->
-    <footer class="bg-slate-900 text-slate-300 pt-12 pb-24 sm:pb-12 border-t-4" style="border-color: #ea580c;">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
-                <div class="space-y-4">
-                    <h3 class="text-xl font-black text-white" dir="ltr">quick-repair</h3>
-                    <p class="text-sm text-slate-400 leading-relaxed">تعطل الثلاجة أو الغسالة لا يحتمل التأجيل؛ فريق quick-repair جاهز للتحرك الفوري وإنجاز الصيانة من الزيارة الأولى بقطع غيار عالية الجودة.</p>
-                    <a href="tel:19387" class="inline-flex items-center gap-2 text-white font-black px-5 py-2.5 rounded-xl shadow transition" style="background-color: #ea580c;">
-                        <i class="fa-solid fa-phone-volume"></i>
-                        <span>الخط الساخن: 19387</span>
-                    </a>
-                </div>
-
-                <div>
-                    <h4 class="text-white font-extrabold text-base mb-4">روابط الموقع</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li><button onclick="navigateTo('home')" class="hover:text-white transition cursor-pointer">الرئيسية</button></li>
-                        <li><button onclick="navigateTo('brands')" class="hover:text-white transition cursor-pointer">صيانة جميع الماركات</button></li>
-                        <li><button onclick="navigateTo('about')" class="hover:text-white transition cursor-pointer">من نحن</button></li>
-                        <li><button onclick="navigateTo('contact')" class="hover:text-white transition cursor-pointer">اتصل بنا</button></li>
-                        <li><button onclick="navigateTo('privacy')" class="hover:text-white transition cursor-pointer">سياسة الخصوصية</button></li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="text-white font-extrabold text-base mb-4">خدمات الصيانة</h4>
-                    <ul class="space-y-2.5 text-sm text-slate-400">
-                        <li onclick="selectApplianceAndScroll('غسالة ملابس')" class="hover:text-white cursor-pointer">صيانة غسالات ملابس وأطباق</li>
-                        <li onclick="selectApplianceAndScroll('ثلاجة')" class="hover:text-white cursor-pointer">صيانة ثلاجات وديب فريزر</li>
-                        <li onclick="selectApplianceAndScroll('تكييف')" class="hover:text-white cursor-pointer">صيانة تكييفات سبليت ومركزي</li>
-                        <li onclick="selectApplianceAndScroll('بوتاجاز')" class="hover:text-white cursor-pointer">صيانة بوتاجازات وسخانات</li>
-                    </ul>
-                </div>
-
-                <div>
-                    <h4 class="text-white font-extrabold text-base mb-4">أرقام الاتصال المباشر</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="tel:19387" class="font-black text-white hover:underline flex items-center gap-2"><i class="fa-solid fa-phone" style="color:#0284c7;"></i> الخط الساخن: 19387</a></li>
-                        <li class="grid grid-cols-2 gap-1.5 text-xs font-bold pt-1">
-                            <a href="tel:01035703366" class="bg-slate-800 hover:bg-slate-700 px-2.5 py-2 rounded-lg text-center" dir="ltr">01035703366</a>
-                            <a href="tel:01226439866" class="bg-slate-800 hover:bg-slate-700 px-2.5 py-2 rounded-lg text-center" dir="ltr">01226439866</a>
-                            <a href="tel:01227435877" class="bg-slate-800 hover:bg-slate-700 px-2.5 py-2 rounded-lg text-center" dir="ltr">01227435877</a>
-                            <a href="tel:01035604477" class="bg-slate-800 hover:bg-slate-700 px-2.5 py-2 rounded-lg text-center" dir="ltr">01035604477</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-            <!-- MANDATORY INDEPENDENT CENTER DISCLAIMER AT THE BOTTOM OF EVERY SITE -->
-            <div class="pt-6 space-y-4">
-                <div class="bg-slate-800/90 border border-amber-500/40 rounded-2xl p-4 sm:p-5 text-center max-w-4xl mx-auto">
-                    <p class="text-xs sm:text-sm text-amber-200 font-bold leading-relaxed">
-                        <i class="fa-solid fa-circle-info text-amber-400 ml-1"></i>
-                        تنويه هام: نحن مركز صيانة مستقل متخصص في إصلاح وصيانة الأجهزة المنزلية خارج الضمان، ولسنا وكلاء أو ممثلين لأي شركة مصنّعة أو علامة تجارية.
-                    </p>
-                </div>
-                <p class="text-xs text-slate-500 text-center">© <span id="currentYear"></span> quick-repair. جميع الحقوق محفوظة.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- ==================== FLOATING CALL ICON BUTTONS (NO WHATSAPP ICON) ==================== -->
-    <div class="fixed bottom-4 left-4 right-4 sm:left-6 sm:right-6 z-50 flex justify-between items-center pointer-events-none">
-        <!-- Hotline 19387 Floating Call Button -->
-        <a href="tel:19387" aria-label="اتصل بالخط الساخن 19387" class="pointer-events-auto call-pulse flex items-center gap-2.5 text-white font-black px-5 py-3.5 sm:px-6 sm:py-4 rounded-full shadow-2xl border-2 border-white/25 transition transform hover:scale-105" style="background-color: #ea580c;">
-            <span class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center">
-                <i class="fa-solid fa-phone-volume text-base"></i>
-            </span>
-            <span class="text-sm sm:text-base">اتصل <span class="text-lg sm:text-xl tracking-wider">19387</span></span>
-        </a>
-
-        <!-- Direct Mobile Call Floating Icon Button -->
-        <a href="tel:01035703366" aria-label="اتصال مباشر بالموبايل 01035703366" class="pointer-events-auto flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white font-black px-5 py-3.5 sm:px-6 sm:py-4 rounded-full shadow-2xl border-2 border-white/20 transition transform hover:scale-105">
-            <span class="w-9 h-9 rounded-full flex items-center justify-center text-slate-950" style="background-color: #0284c7;">
-                <i class="fa-solid fa-phone text-base"></i>
-            </span>
-            <span class="text-sm sm:text-base" dir="ltr">01035703366</span>
-        </a>
+  <!-- Google AdSense Compliant Banner Slot (Clearly Labeled & Separated from Navigation) -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 w-full">
+    <div class="bg-linen/70 border border-stone/15 rounded-2xl p-2.5 text-center">
+      <span class="block text-[10px] uppercase tracking-[0.2em] text-stone/70 mb-1">Advertisement</span>
+      <div class="max-w-3xl mx-auto h-16 sm:h-20 rounded-xl bg-white/85 border border-dashed border-stone/25 flex flex-col items-center justify-center px-4">
+        <p class="text-xs font-medium text-stone">Google AdSense Responsive Display Slot (728x90)</p>
+        <p class="text-[11px] text-stone/70">Clearly separated from interactive store controls per Google Publisher Policies</p>
+      </div>
     </div>
+  </div>
 
-    <script>
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
+  <!-- MAIN CONTENT VIEWS -->
+  <main id="main-content" class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 w-full">
 
-        const brandsData = [
-            { name: 'كريازي', en: 'Kiriazi', desc: 'صيانة متخصصة لثلاجات وديب فريزر وغسالات كريازي بقطع غيار عالية الجودة.', icon: 'fa-snowflake' },
-            { name: 'توشيبا', en: 'Toshiba', desc: 'إصلاح فوري لثلاجات وغسالات وسخانات توشيبا بالمنزل في القاهرة والجيزة.', icon: 'fa-gears' },
-            { name: 'وايت بوينت', en: 'White Point', desc: 'خبراء صيانة غسالات الأطباق والملابس وثلاجات وديب فريزر وايت بوينت.', icon: 'fa-shirt' },
-            { name: 'وايت ويل', en: 'White Whale', desc: 'صيانة شاملة لكافة موديلات ثلاجات وغسالات وبوتاجازات وايت ويل.', icon: 'fa-screwdriver-wrench' },
-            { name: 'شارب', en: 'Sharp', desc: 'صيانة ثلاجات ديجيتال وإنفرتر وتكييفات وغسالات شارب بأحدث أجهزة الفحص.', icon: 'fa-microchip' },
-            { name: 'الكتروستار', en: 'Electrostar', desc: 'إصلاح ثلاجات وديب فريزر وغسالات وسخانات الكتروستار بالمنزل.', icon: 'fa-icicles' },
-            { name: 'يونيفرسال', en: 'Universal', desc: 'صيانة سريعة لبوتاجازات وسخانات وغسالات يونيفرسال بقطع غيار متوافقة.', icon: 'fa-fire-burner' },
-            { name: 'فريش', en: 'Fresh', desc: 'إصلاح بوتاجازات وسخانات وتكييفات وغسالات وثلاجات فريش مع ضمان على الصيانة.', icon: 'fa-temperature-arrow-up' },
-            { name: 'يونيون اير', en: 'Unionaire', desc: 'صيانة تكييفات وبوتاجازات وثلاجات وديب فريزر وغسالات يونيون اير بالمنزل.', icon: 'fa-fan' },
-            { name: 'سيمنس', en: 'Siemens', desc: 'صيانة احترافية لأجهزة سيمنس (غسالات أطباق وملابس وثلاجات) خارج الضمان.', icon: 'fa-award' },
-            { name: 'جولدي', en: 'Goldi', desc: 'صيانة متكاملة لأجهزة جولدي المنزلية (ثلاجات، غسالات، بوتاجازات، سخانات).', icon: 'fa-house-circle-check' },
-            { name: 'زانوسي', en: 'Zanussi', desc: 'صيانة غسالات أوتوماتيك وثلاجات وبوتاجازات زانوسي بقطع غيار عالية الجودة.', icon: 'fa-shield-halved' }
-        ];
+    <!-- ===================================================================
+         VIEW 1: HOME PAGE
+    ==================================================================== -->
+    <section id="view-home" class="app-view page-transition space-y-16">
+      
+      <!-- Architectural Hero Banner -->
+      <div class="rounded-3xl overflow-hidden bg-walnut text-alabaster shadow-xl border border-stone/15">
+        <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[500px]">
+          <div class="lg:col-span-6 p-8 sm:p-12 lg:p-16 flex flex-col justify-center space-y-6">
+            <div class="inline-flex items-center space-x-2 bg-white/10 px-3.5 py-1.5 rounded-full w-fit border border-white/15">
+              <span class="w-2 h-2 rounded-full bg-brass"></span>
+              <span class="text-xs font-semibold tracking-wider uppercase text-alabaster">Direct From Damietta Workshops</span>
+            </div>
+            <h1 class="font-serif text-3xl sm:text-5xl font-bold leading-tight">
+              Solid Beech Wood Furniture Crafted for <span class="text-brass italic">Modern Egyptian Homes.</span>
+            </h1>
+            <p class="text-alabaster/80 text-base sm:text-lg leading-relaxed max-w-xl">
+              Retail &amp; wholesale furniture trading across Cairo, Giza, Alexandria, and the North Coast. Kiln-dried Romanian beech frames, stain-resistant European upholstery, and transparent EGP pricing.
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button onclick="navigateTo('shop')" class="px-6 py-3.5 rounded-xl bg-cognac hover:bg-cognac/90 text-white font-semibold text-sm transition shadow-md">
+                Browse 2026 Catalog
+              </button>
+              <button onclick="navigateTo('trade')" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition">
+                Request B2B Wholesale Quote
+              </button>
+            </div>
+          </div>
 
-        function renderBrands() {
-            const grid = document.getElementById('brands-grid');
-            if (!grid) return;
-            grid.innerHTML = brandsData.map(brand => `
-                <div class="bg-white rounded-3xl p-6 shadow-sm hover:shadow-lg border border-slate-200 flex flex-col justify-between transition">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-xl" style="background-color: #fff7ed; color: #ea580c;">
-                                <i class="fa-solid ${brand.icon}"></i>
-                            </div>
-                            <span class="text-xs font-extrabold uppercase tracking-wider bg-slate-100 text-slate-600 px-3 py-1 rounded-full">${brand.en}</span>
-                        </div>
-                        <h3 class="text-xl font-black text-slate-900 mb-2">صيانة ${brand.name}</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-6">${brand.desc}</p>
-                    </div>
-                    <button onclick="selectBrandAndBook('${brand.name}')" class="w-full py-3 px-4 rounded-xl text-white font-bold text-sm transition flex items-center justify-center gap-2 shadow-sm cursor-pointer" style="background-color: #ea580c;">
-                        <i class="fa-solid fa-calendar-check"></i>
-                        <span>طلب صيانة ${brand.name}</span>
-                    </button>
-                </div>
-            `).join('');
+          <!-- Architectural Illustrated Showcase Panel (100% Reliable Vector + Gradient Scene) -->
+          <div class="lg:col-span-6 relative bg-gradient-to-br from-[#2B2724] via-[#3A332D] to-[#1E1C1A] p-8 sm:p-12 flex flex-col justify-between overflow-hidden min-h-[340px]">
+            <!-- Decorative Architectural Arch & Sun -->
+            <div class="absolute -right-16 -top-16 w-72 h-72 rounded-full bg-brass/15 blur-2xl pointer-events-none"></div>
+            <div class="absolute right-8 top-8 w-44 h-64 rounded-t-full border border-brass/30 bg-gradient-to-b from-brass/10 to-transparent pointer-events-none"></div>
+
+            <div class="relative z-10 flex justify-between items-start">
+              <span class="bg-walnut/80 backdrop-blur-sm border border-white/15 px-3.5 py-1.5 rounded-full text-xs text-brass font-medium">
+                Signature Collection 2026
+              </span>
+              <span class="text-xs text-alabaster/60 font-medium">5-Year Structural Warranty</span>
+            </div>
+
+            <!-- High-Craft Architectural Sofa & Table SVG Illustration -->
+            <div class="relative z-10 my-auto py-6 flex items-center justify-center">
+              <svg class="w-full max-w-md h-auto drop-shadow-2xl" viewBox="0 0 480 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Floor Shadow -->
+                <ellipse cx="240" cy="212" rx="195" ry="12" fill="#12100E" fill-opacity="0.65" />
+                <!-- Floor Lamp -->
+                <path d="M74 205V68" stroke="#C49A5B" stroke-width="3" stroke-linecap="round"/>
+                <ellipse cx="74" cy="206" rx="18" ry="4" fill="#C49A5B"/>
+                <path d="M52 68C52 50 96 50 96 68H52Z" fill="#FAF8F5"/>
+                <path d="M56 68L48 92H100L92 68" fill="#C49A5B" fill-opacity="0.25"/>
+                <!-- Modern Curved Sofa Backrest -->
+                <rect x="115" y="102" width="250" height="58" rx="24" fill="#B85D3B"/>
+                <!-- Sofa Seat Cushions -->
+                <rect x="122" y="142" width="116" height="32" rx="12" fill="#CC6D49"/>
+                <rect x="242" y="142" width="116" height="32" rx="12" fill="#CC6D49"/>
+                <!-- Sofa Armrests -->
+                <rect x="104" y="124" width="26" height="52" rx="13" fill="#9E4B2D"/>
+                <rect x="350" y="124" width="26" height="52" rx="13" fill="#9E4B2D"/>
+                <!-- Accent Pillows -->
+                <rect x="136" y="116" width="34" height="28" rx="8" transform="rotate(-8 136 116)" fill="#FAF8F5"/>
+                <rect x="310" y="112" width="34" height="28" rx="8" transform="rotate(8 310 112)" fill="#4A5D4E"/>
+                <!-- Solid Beech Wood Base & Legs -->
+                <rect x="112" y="174" width="256" height="10" rx="5" fill="#C49A5B"/>
+                <path d="M132 184L126 208" stroke="#C49A5B" stroke-width="5" stroke-linecap="round"/>
+                <path d="M348 184L354 208" stroke="#C49A5B" stroke-width="5" stroke-linecap="round"/>
+                <!-- Travertine Coffee Table -->
+                <ellipse cx="240" cy="196" rx="68" ry="10" fill="#F2EDE4"/>
+                <rect x="208" y="198" width="18" height="14" rx="4" fill="#D8CFC0"/>
+                <rect x="254" y="198" width="18" height="14" rx="4" fill="#D8CFC0"/>
+              </svg>
+            </div>
+
+            <div class="relative z-10 bg-walnut/90 backdrop-blur-md border border-white/15 p-4 rounded-2xl flex items-center justify-between gap-4">
+              <div>
+                <p class="text-xs text-brass font-semibold uppercase tracking-wider">Best-Selling Centerpiece</p>
+                <p class="text-sm font-bold text-white">Maadi Curved 3-Seater Sofa — 34,500 EGP</p>
+              </div>
+              <button onclick="openProductModal('prod-1')" class="px-4 py-2 rounded-xl bg-cognac hover:bg-cognac/90 text-white text-xs font-semibold shrink-0 transition">
+                Inspect Specs
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust & Value Pillars -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white p-6 rounded-2xl border border-stone/10 flex items-start space-x-4">
+          <div class="w-11 h-11 rounded-xl bg-linen text-cognac flex items-center justify-center shrink-0">
+            <i data-lucide="trees" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-base font-bold text-walnut">Kiln-Dried Beech Wood</h3>
+            <p class="text-xs text-stone mt-1 leading-relaxed">Grade-A imported Romanian beech crafted in our Damietta workshops.</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone/10 flex items-start space-x-4">
+          <div class="w-11 h-11 rounded-xl bg-linen text-sage flex items-center justify-center shrink-0">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-base font-bold text-walnut">5-Year Frame Warranty</h3>
+            <p class="text-xs text-stone mt-1 leading-relaxed">Written structural guarantee covering joinery, springs, and high-density foam.</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone/10 flex items-start space-x-4">
+          <div class="w-11 h-11 rounded-xl bg-linen text-cognac flex items-center justify-center shrink-0">
+            <i data-lucide="truck" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-base font-bold text-walnut">White-Glove Delivery</h3>
+            <p class="text-xs text-stone mt-1 leading-relaxed">Room-of-choice delivery &amp; assembly across Cairo, Giza, Alex &amp; Sahel.</p>
+          </div>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-stone/10 flex items-start space-x-4">
+          <div class="w-11 h-11 rounded-xl bg-linen text-sage flex items-center justify-center shrink-0">
+            <i data-lucide="credit-card" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif text-base font-bold text-walnut">Flexible EGP Payments</h3>
+            <p class="text-xs text-stone mt-1 leading-relaxed">Cash on delivery deposit, bank cards, or up to 24-month installments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shop by Category -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">Curated Collections</span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-walnut mt-1">Shop by Furniture Category</h2>
+          </div>
+          <button onclick="navigateTo('shop')" class="text-sm font-semibold text-cognac hover:underline inline-flex items-center">
+            View Full Catalog <i data-lucide="arrow-right" class="w-4 h-4 ml-1.5"></i>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <button onclick="filterAndGoShop('Living Room')" class="group text-left bg-white p-6 rounded-3xl border border-stone/10 hover:border-cognac/40 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-linen group-hover:bg-cognac group-hover:text-white text-walnut flex items-center justify-center mb-4 transition">
+              <i data-lucide="sofa" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-walnut">Living Room</h3>
+            <p class="text-xs text-stone mt-1">Sofas, L-shapes &amp; armchairs</p>
+          </button>
+
+          <button onclick="filterAndGoShop('Bedrooms')" class="group text-left bg-white p-6 rounded-3xl border border-stone/10 hover:border-cognac/40 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-linen group-hover:bg-cognac group-hover:text-white text-walnut flex items-center justify-center mb-4 transition">
+              <i data-lucide="bed-double" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-walnut">Bedrooms</h3>
+            <p class="text-xs text-stone mt-1">Master sets, beds &amp; wardrobes</p>
+          </button>
+
+          <button onclick="filterAndGoShop('Dining Sets')" class="group text-left bg-white p-6 rounded-3xl border border-stone/10 hover:border-cognac/40 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-linen group-hover:bg-cognac group-hover:text-white text-walnut flex items-center justify-center mb-4 transition">
+              <i data-lucide="utensils" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-walnut">Dining Sets</h3>
+            <p class="text-xs text-stone mt-1">6 to 10-seat oak &amp; marble tables</p>
+          </button>
+
+          <button onclick="filterAndGoShop('Office & Commercial')" class="group text-left bg-white p-6 rounded-3xl border border-stone/10 hover:border-cognac/40 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-linen group-hover:bg-cognac group-hover:text-white text-walnut flex items-center justify-center mb-4 transition">
+              <i data-lucide="briefcase" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-walnut">Office &amp; Commercial</h3>
+            <p class="text-xs text-stone mt-1">Executive desks &amp; hotel seating</p>
+          </button>
+
+          <button onclick="filterAndGoShop('Outdoor & Sahel')" class="group text-left bg-white p-6 rounded-3xl border border-stone/10 hover:border-cognac/40 hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-linen group-hover:bg-cognac group-hover:text-white text-walnut flex items-center justify-center mb-4 transition">
+              <i data-lucide="sun" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-walnut">Outdoor &amp; Sahel</h3>
+            <p class="text-xs text-stone mt-1">Teak &amp; rattan coastal lounges</p>
+          </button>
+        </div>
+      </div>
+
+      <!-- Best-Selling Products Grid -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-sage">Customer Favorites</span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-walnut mt-1">Best-Selling Furniture in Egypt</h2>
+          </div>
+          <p class="text-sm text-stone max-w-md">All prices include VAT and standard Damietta beech wood structural framing.</p>
+        </div>
+
+        <div id="home-bestsellers-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+      </div>
+
+      <!-- B2B & Wholesale Trade Callout Banner -->
+      <div class="bg-linen rounded-3xl p-8 sm:p-12 border border-stone/15">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-sage/15 text-sage text-xs font-bold uppercase tracking-wider">
+              Commercial &amp; Export Supply
+            </span>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold text-walnut">
+              Furnishing a Compound, Hotel, Cafe, or Retail Showroom?
+            </h2>
+            <p class="text-stone text-sm sm:text-base leading-relaxed max-w-2xl">
+              Partner directly with NileTimber's Damietta manufacturing facility. We supply interior designers, hospitality developers, and furniture retailers across Egypt and MENA with custom dimensions, fire-retardant commercial fabrics, and volume trade discounts up to 28%.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
+            <button onclick="navigateTo('trade')" class="px-6 py-4 rounded-xl bg-walnut hover:bg-cognac text-white font-semibold text-sm text-center transition shadow-sm">
+              Open B2B Trade Portal
+            </button>
+            <button onclick="navigateTo('showrooms')" class="px-6 py-3.5 rounded-xl bg-white hover:bg-alabaster text-walnut border border-stone/20 font-semibold text-sm text-center transition">
+              Visit Factory &amp; Showrooms
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ===================================================================
+         VIEW 2: SHOP / INTERACTIVE PRODUCT CATALOG
+    ==================================================================== -->
+    <section id="view-shop" class="app-view hidden page-transition space-y-8">
+      <div class="bg-linen rounded-3xl p-8 sm:p-10 border border-stone/10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">Retail &amp; Trade Catalog</span>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-walnut mt-2">Egyptian Handcrafted Furniture</h1>
+        <p class="text-stone text-sm sm:text-base mt-3 max-w-2xl">
+          Filter by room category, budget in EGP, or search by wood finish and item name. Click any item to inspect exact dimensions, material specs, and installment estimates.
+        </p>
+      </div>
+
+      <!-- Filter & Search Bar -->
+      <div class="bg-white p-5 rounded-2xl border border-stone/15 shadow-sm space-y-4">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+          <!-- Search Input -->
+          <div class="md:col-span-5 relative">
+            <i data-lucide="search" class="w-4 h-4 text-stone absolute left-4 top-1/2 -translate-y-1/2"></i>
+            <input 
+              id="catalog-search" 
+              type="text" 
+              oninput="renderCatalog()" 
+              placeholder="Search sofas, beech dining, beds, Sahel..." 
+              class="w-full pl-11 pr-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac"
+            />
+          </div>
+
+          <!-- Price Filter -->
+          <div class="md:col-span-4">
+            <select id="catalog-price" onchange="renderCatalog()" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm text-walnut focus:outline-none focus:border-cognac">
+              <option value="all">All Prices (EGP)</option>
+              <option value="under-20000">Under 20,000 EGP</option>
+              <option value="20000-40000">20,000 – 40,000 EGP</option>
+              <option value="above-40000">Above 40,000 EGP</option>
+            </select>
+          </div>
+
+          <!-- Sort Order -->
+          <div class="md:col-span-3">
+            <select id="catalog-sort" onchange="renderCatalog()" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm text-walnut focus:outline-none focus:border-cognac">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div class="flex flex-wrap gap-2 pt-2 border-t border-stone/10" id="category-pills">
+          <button onclick="setCatalogCategory('All')" data-cat="All" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-walnut text-white transition">All Categories</button>
+          <button onclick="setCatalogCategory('Living Room')" data-cat="Living Room" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-alabaster text-walnut hover:bg-linen transition">Living Room</button>
+          <button onclick="setCatalogCategory('Bedrooms')" data-cat="Bedrooms" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-alabaster text-walnut hover:bg-linen transition">Bedrooms</button>
+          <button onclick="setCatalogCategory('Dining Sets')" data-cat="Dining Sets" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-alabaster text-walnut hover:bg-linen transition">Dining Sets</button>
+          <button onclick="setCatalogCategory('Office & Commercial')" data-cat="Office & Commercial" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-alabaster text-walnut hover:bg-linen transition">Office &amp; Commercial</button>
+          <button onclick="setCatalogCategory('Outdoor & Sahel')" data-cat="Outdoor & Sahel" class="cat-pill px-4 py-2 rounded-xl text-xs font-semibold bg-alabaster text-walnut hover:bg-linen transition">Outdoor &amp; Sahel</button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 3: B2B & WHOLESALE TRADE PORTAL
+    ==================================================================== -->
+    <section id="view-trade" class="app-view hidden page-transition space-y-12">
+      <div class="bg-walnut text-alabaster rounded-3xl p-8 sm:p-12">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-brass">B2B Furniture Manufacturing &amp; Supply</span>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold mt-2">Wholesale &amp; Commercial Trade Program</h1>
+        <p class="text-alabaster/80 text-base sm:text-lg mt-4 max-w-3xl leading-relaxed">
+          We partner with furniture retailers, interior design studios, compound developers, and boutique hotels across Egypt and the Gulf. Benefit from direct Damietta factory pricing, custom CAD prototyping, and dedicated logistics.
+        </p>
+      </div>
+
+      <!-- Tiered Wholesale Discounts -->
+      <div>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-walnut mb-6">Volume Trade Discount Structure</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-7 rounded-3xl border border-stone/15 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-sage">Tier 01 • Design Studios</span>
+            <h3 class="font-serif text-2xl font-bold text-walnut">12% Trade Discount</h3>
+            <p class="text-xs text-stone">For registered interior architects &amp; decorators furnishing single residential villas or apartments (Orders 150,000+ EGP).</p>
+            <ul class="text-xs text-walnut space-y-1.5 pt-2 border-t border-stone/10">
+              <li>• Free fabric &amp; wood stain sample box</li>
+              <li>• Custom upholstery fabric selection</li>
+              <li>• Priority 21-day production slot</li>
+            </ul>
+          </div>
+
+          <div class="bg-linen p-7 rounded-3xl border-2 border-cognac space-y-3 relative">
+            <span class="absolute -top-3 right-6 bg-cognac text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Most Popular</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-cognac">Tier 02 • Retail Dealers</span>
+            <h3 class="font-serif text-2xl font-bold text-walnut">20% Wholesale Margin</h3>
+            <p class="text-xs text-stone">For regional furniture showrooms in Alexandria, Mansoura, Tanta, and Upper Egypt ordering 5+ units per SKU.</p>
+            <ul class="text-xs text-walnut space-y-1.5 pt-2 border-t border-stone/10">
+              <li>• White-label branding options</li>
+              <li>• Consolidated freight across Egypt</li>
+              <li>• 5-year structural factory guarantee</li>
+            </ul>
+          </div>
+
+          <div class="bg-white p-7 rounded-3xl border border-stone/15 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-walnut">Tier 03 • Hospitality &amp; Export</span>
+            <h3 class="font-serif text-2xl font-bold text-walnut">Up to 28% Contract Rate</h3>
+            <p class="text-xs text-stone">For hotels, Sahel resorts, co-working spaces, and containerized export orders (20ft / 40ft HC from Damietta Port).</p>
+            <ul class="text-xs text-walnut space-y-1.5 pt-2 border-t border-stone/10">
+              <li>• Custom shop drawings &amp; BOQ execution</li>
+              <li>• Commercial-grade Martindale 80k+ fabrics</li>
+              <li>• Export fumigation &amp; customs docs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Bulk Quotation Request Form -->
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stone/15 shadow-sm">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">Instant Commercial Desk</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-walnut mt-1">Request a Wholesale / Bulk Quotation</h2>
+          <p class="text-sm text-stone mt-2 mb-6">Submit your project details or SKU quantities below. Our Damietta &amp; Cairo commercial desk responds with an itemized EGP/USD quotation within 24 business hours.</p>
+
+          <form id="b2b-form" onsubmit="handleB2BSubmit(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-walnut mb-1.5">Company / Studio Name *</label>
+                <input type="text" required placeholder="e.g., Nile Horizon Developments" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-walnut mb-1.5">Contact Person &amp; Role *</label>
+                <input type="text" required placeholder="e.g., Eng. Tarek Abdelrahman" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-walnut mb-1.5">Business Email *</label>
+                <input type="email" required placeholder="procurement@company.eg" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-walnut mb-1.5">Phone / WhatsApp *</label>
+                <input type="tel" required placeholder="+20 100 000 0000" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-walnut mb-1.5">Buyer Type</label>
+                <select class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac">
+                  <option>Furniture Retail Dealer</option>
+                  <option>Interior Designer / Architect</option>
+                  <option>Hotel / Resort / Restaurant</option>
+                  <option>Corporate Office Fit-Out</option>
+                  <option>International Export Buyer</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-walnut mb-1.5">Required Items, Quantities &amp; Delivery Governorate *</label>
+              <textarea rows="4" required placeholder="List required models (e.g., 15x Maadi Sofas, 10x Giza Dining Sets) or attach your project scope..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac"></textarea>
+            </div>
+
+            <button type="submit" class="px-6 py-3.5 rounded-xl bg-walnut hover:bg-cognac text-white font-semibold text-sm transition shadow-sm">
+              Submit Bulk Quote Request
+            </button>
+          </form>
+
+          <div id="b2b-success" class="hidden mt-5 p-4 rounded-2xl bg-sage/15 border border-sage/30 text-walnut text-sm flex items-center space-x-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-sage shrink-0"></i>
+            <span>Your B2B wholesale inquiry has been logged (Ref #NT-B2B-2026). A commercial account manager will contact you within 24 hours.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 4: SHOWROOMS, SHIPPING & INSTALLMENTS
+    ==================================================================== -->
+    <section id="view-showrooms" class="app-view hidden page-transition space-y-12">
+      <div class="bg-linen rounded-3xl p-8 sm:p-12 border border-stone/10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">Physical Presence &amp; Logistics</span>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-walnut mt-2">Showrooms, Delivery &amp; Installments</h1>
+        <p class="text-stone text-base mt-3 max-w-2xl">
+          Experience our wood finishes and upholstery comfort in person at our Cairo &amp; Damietta locations, or order online with transparent nationwide shipping rates.
+        </p>
+      </div>
+
+      <!-- Showroom Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-3xl border border-stone/15 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-cognac/15 text-cognac text-xs font-bold">Flagship Showroom</span>
+          <h3 class="font-serif text-xl font-bold text-walnut">New Cairo — Fifth Settlement</h3>
+          <p class="text-sm text-stone">Plot 42, North 90th Street, Near Cairo Festival City, New Cairo, Cairo Governorate</p>
+          <p class="text-xs text-walnut font-medium pt-2 border-t border-stone/10">Daily: 11:00 AM – 10:30 PM • Tel: +20 2 2617 4420</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-3xl border border-stone/15 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-sage/15 text-sage text-xs font-bold">West Cairo Gallery</span>
+          <h3 class="font-serif text-xl font-bold text-walnut">Sheikh Zayed — Arkan Plaza Area</h3>
+          <p class="text-sm text-stone">Building B3, Al-Bostan Street, Sheikh Zayed City, Giza Governorate</p>
+          <p class="text-xs text-walnut font-medium pt-2 border-t border-stone/10">Daily: 11:00 AM – 10:30 PM • Tel: +20 2 3851 9012</p>
+        </div>
+
+        <div class="bg-white p-7 rounded-3xl border border-stone/15 space-y-3">
+          <span class="inline-block px-3 py-1 rounded-full bg-walnut text-brass text-xs font-bold">Manufacturing &amp; Wholesale Hub</span>
+          <h3 class="font-serif text-xl font-bold text-walnut">New Damietta Industrial Zone</h3>
+          <p class="text-sm text-stone">Block 18, Furniture Manufacturing District, New Damietta, Damietta Governorate</p>
+          <p class="text-xs text-walnut font-medium pt-2 border-t border-stone/10">Sat – Thu: 9:00 AM – 6:00 PM • Tel: +20 57 240 8815</p>
+        </div>
+      </div>
+
+      <!-- Egyptian Governorate Delivery Rates Table -->
+      <div class="bg-white rounded-3xl p-8 border border-stone/15 overflow-hidden">
+        <h2 class="font-serif text-2xl font-bold text-walnut mb-2">Nationwide Delivery &amp; Assembly Schedule</h2>
+        <p class="text-sm text-stone mb-6">All shipments travel in padded enclosed trucks with professional carpentry assembly included upon arrival.</p>
+        
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="border-b border-stone/20 text-xs uppercase tracking-wider text-stone bg-alabaster">
+                <th class="py-3.5 px-4 rounded-tl-xl">Region / Governorate</th>
+                <th class="py-3.5 px-4">In-Stock Lead Time</th>
+                <th class="py-3.5 px-4">Custom Order Lead Time</th>
+                <th class="py-3.5 px-4 rounded-tr-xl">Flat Delivery &amp; Assembly Fee</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone/10 text-walnut">
+              <tr>
+                <td class="py-3.5 px-4 font-semibold">Greater Cairo &amp; Giza (incl. Zayed, October, New Cairo)</td>
+                <td class="py-3.5 px-4">3 – 5 Business Days</td>
+                <td class="py-3.5 px-4">18 – 24 Business Days</td>
+                <td class="py-3.5 px-4 font-semibold text-sage">650 EGP (Free above 45,000 EGP)</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold">Alexandria &amp; North Coast (Sahel / Alamein)</td>
+                <td class="py-3.5 px-4">5 – 7 Business Days</td>
+                <td class="py-3.5 px-4">21 – 28 Business Days</td>
+                <td class="py-3.5 px-4 font-semibold">1,100 EGP</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold">Delta &amp; Suez Canal (Mansoura, Tanta, Ismailia, Port Said)</td>
+                <td class="py-3.5 px-4">4 – 6 Business Days</td>
+                <td class="py-3.5 px-4">20 – 25 Business Days</td>
+                <td class="py-3.5 px-4 font-semibold">850 EGP</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-4 font-semibold">Upper Egypt &amp; Red Sea (Asyut, Luxor, Aswan, Hurghada)</td>
+                <td class="py-3.5 px-4">7 – 10 Business Days</td>
+                <td class="py-3.5 px-4">25 – 32 Business Days</td>
+                <td class="py-3.5 px-4 font-semibold">1,650 EGP</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Payment & Installment Partners -->
+      <div class="bg-linen rounded-3xl p-8 border border-stone/10">
+        <h2 class="font-serif text-2xl font-bold text-walnut mb-3">0% Interest Installment Partners in Egypt</h2>
+        <p class="text-sm text-stone mb-6">Split your furniture purchase over 6, 12, 18, or 24 months with zero down payment through our verified Egyptian financial partners:</p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+          <div class="bg-white p-4 rounded-2xl border border-stone/10">
+            <span class="font-bold text-walnut block">ValU</span>
+            <span class="text-xs text-stone">6 to 24 Months</span>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-stone/10">
+            <span class="font-bold text-walnut block">CIB Egypt</span>
+            <span class="text-xs text-stone">0% up to 12 Months</span>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-stone/10">
+            <span class="font-bold text-walnut block">National Bank of Egypt</span>
+            <span class="text-xs text-stone">0% up to 12 Months</span>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-stone/10">
+            <span class="font-bold text-walnut block">Bank Misr &amp; QNB</span>
+            <span class="text-xs text-stone">6 to 18 Months</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 5: ABOUT US & CONTACT
+    ==================================================================== -->
+    <section id="view-about" class="app-view hidden page-transition space-y-12">
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stone/10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">About NileTimber Home</span>
+          <h1 class="font-serif text-3xl sm:text-5xl font-bold text-walnut leading-tight">
+            Three Generations of Damietta Woodworking Meets Contemporary Living.
+          </h1>
+          <p class="text-stone text-base leading-relaxed">
+            Registered in Egypt under Commercial Registry No. <strong>184920-Damietta</strong> and Tax Card <strong>512-884-309</strong>, NileTimber Home bridges Egypt's historic furniture capital in Damietta with modern retail showrooms in Cairo and Giza.
+          </p>
+          <p class="text-stone text-sm leading-relaxed">
+            Every frame is constructed from kiln-dried imported Romanian beech wood with mortise-and-tenon joinery, finished with non-toxic European water-based lacquers, and upholstered in durable, easy-clean textiles tailored for Egyptian family life.
+          </p>
+        </div>
+        <div class="lg:col-span-5 bg-linen p-7 rounded-2xl border border-stone/10 space-y-4">
+          <h3 class="font-serif text-xl font-bold text-walnut">Verified Business Details</h3>
+          <ul class="space-y-3 text-sm text-stone">
+            <li><strong class="text-walnut">Legal Entity:</strong> NileTimber Furniture Trading &amp; Manufacturing S.A.E.</li>
+            <li><strong class="text-walnut">Head Office:</strong> Plot 42, North 90th Street, New Cairo, Cairo, Egypt</li>
+            <li><strong class="text-walnut">Factory:</strong> Block 18, Industrial Zone, New Damietta, Egypt</li>
+            <li><strong class="text-walnut">Customer Support:</strong> support@niletimber.eg</li>
+            <li><strong class="text-walnut">Hotline:</strong> +20 2 2617 4420 (Daily 10 AM – 10 PM EET)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact Us Form -->
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stone/10 max-w-3xl mx-auto">
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-walnut mb-2">Contact Customer Care</h2>
+        <p class="text-sm text-stone mb-6">Have a question about custom fabric swatches, order status, or showroom appointments? Send us a message.</p>
+
+        <form id="contact-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-walnut mb-1.5">Full Name *</label>
+              <input type="text" required placeholder="e.g., Nadine El-Shazly" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-walnut mb-1.5">Email Address *</label>
+              <input type="email" required placeholder="nadine@example.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1.5">Subject</label>
+            <select class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac">
+              <option>Product &amp; Custom Dimensions Inquiry</option>
+              <option>Order Tracking &amp; Delivery</option>
+              <option>Warranty &amp; After-Sales Service</option>
+              <option>Privacy / Data Protection Request</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1.5">Message *</label>
+            <textarea rows="4" required placeholder="How can our team assist you?" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-stone/20 text-sm focus:outline-none focus:border-cognac"></textarea>
+          </div>
+          <button type="submit" class="px-6 py-3.5 rounded-xl bg-walnut hover:bg-cognac text-white font-semibold text-sm transition">
+            Send Inquiry
+          </button>
+        </form>
+
+        <div id="contact-success" class="hidden mt-4 p-4 rounded-2xl bg-sage/15 border border-sage/30 text-walnut text-sm flex items-center space-x-3">
+          <i data-lucide="check-circle-2" class="w-5 h-5 text-sage shrink-0"></i>
+          <span>Thank you! Your inquiry has been sent to our Cairo customer care desk.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         VIEW 6: PRIVACY POLICY, TERMS OF SERVICE & REFUND POLICY
+         (Google Ads & Google AdSense Policy Compliant)
+    ==================================================================== -->
+    <section id="view-legal" class="app-view hidden page-transition space-y-8">
+      <div class="bg-linen rounded-3xl p-8 sm:p-12 border border-stone/10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cognac">Transparency &amp; Consumer Protection</span>
+        <h1 class="font-serif text-3xl sm:text-5xl font-bold text-walnut mt-2">Privacy Policy, Terms &amp; Refund Policy</h1>
+        <p class="text-stone text-sm mt-3">Effective Date: December 2026 • NileTimber Furniture Trading &amp; Manufacturing S.A.E. (niletimber.eg)</p>
+      </div>
+
+      <div class="bg-white rounded-3xl p-8 sm:p-12 border border-stone/10 space-y-8 text-sm text-stone leading-relaxed max-w-4xl mx-auto">
+        
+        <!-- 1. Privacy Policy -->
+        <div class="space-y-3">
+          <h2 class="font-serif text-2xl font-bold text-walnut">1. Privacy Policy &amp; Personal Data Protection</h2>
+          <p>
+            NileTimber Home ("we", "our", or "us") respects your privacy and is committed to protecting personal data in accordance with the <strong>Egyptian Personal Data Protection Law (Law No. 151 of 2020)</strong>, GDPR standards, and <strong>Google Ads / AdSense Publisher Policies</strong>.
+          </p>
+          <p>
+            <strong>Information We Collect:</strong> When you place an order, request a B2B wholesale quote, or submit a contact inquiry, we collect only the information necessary to fulfill your request: full name, delivery address in Egypt, phone number, email address, and order preferences. We never sell, rent, or trade your personal information to unauthorized third parties.
+          </p>
+        </div>
+
+        <!-- 2. Google Ads & AdSense Cookies Disclosure -->
+        <div class="space-y-3 pt-4 border-t border-stone/10">
+          <h2 class="font-serif text-2xl font-bold text-walnut">2. Cookies, Google Ads &amp; AdSense Disclosure</h2>
+          <p>
+            Our website uses first-party functional cookies (such as preserving your shopping cart items) as well as third-party advertising and analytics cookies from Google:
+          </p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li>Third-party vendors, including Google, use cookies (including the <strong>DoubleClick DART cookie</strong>) to serve ads based on a user's prior visits to <code>niletimber.eg</code> or other websites.</li>
+            <li>Google's use of advertising cookies enables it and its partners to serve relevant home and furniture advertisements to visitors.</li>
+            <li>Visitors may opt out of personalized advertising at any time by visiting <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer" class="text-cognac underline font-medium">Google Ad Settings (My Ad Center)</a> or <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" class="text-cognac underline font-medium">www.aboutads.info</a>.</li>
+          </ul>
+          <div class="pt-1">
+            <button onclick="openCookieBanner()" class="px-4 py-2.5 rounded-xl bg-linen hover:bg-walnut hover:text-white text-walnut font-semibold text-xs transition border border-stone/15">
+              Update Cookie Consent Preferences
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. Return, Exchange & Refund Policy (Egyptian Consumer Protection Law) -->
+        <div class="space-y-3 pt-4 border-t border-stone/10">
+          <h2 class="font-serif text-2xl font-bold text-walnut">3. Return, Exchange &amp; Refund Policy</h2>
+          <p>
+            In compliance with the <strong>Egyptian Consumer Protection Agency (CPA) Law No. 181 of 2018</strong>:
+          </p>
+          <ul class="list-disc pl-5 space-y-2">
+            <li><strong>14-Day Return Window (Standard In-Stock Items):</strong> You may return or exchange standard catalog furniture within <strong>14 calendar days</strong> of delivery, provided the item is in its original, unused condition without stains, scratches, or customer-inflicted damage.</li>
+            <li><strong>Manufacturing Defects:</strong> If an item arrives with a structural or manufacturing defect, NileTimber Home will repair or replace the item at zero cost within 7 business days, or issue a full 100% refund.</li>
+            <li><strong>Custom-Made Orders:</strong> Bespoke furniture manufactured to custom customer dimensions or special-order upholstery fabrics are eligible for free repair/replacement if defective, and may be canceled prior to wood-cutting within 48 hours of order confirmation.</li>
+            <li><strong>Refund Processing:</strong> Approved refunds are processed within 5–7 business days via the original payment method (Bank Transfer, Credit Card reversal, or ValU limit restoration).</li>
+          </ul>
+        </div>
+
+        <!-- 4. Terms of Service -->
+        <div class="space-y-3 pt-4 border-t border-stone/10">
+          <h2 class="font-serif text-2xl font-bold text-walnut">4. Terms of Service &amp; Pricing Transparency</h2>
+          <p>
+            All retail prices displayed on <code>niletimber.eg</code> are listed in <strong>Egyptian Pounds (EGP)</strong> and include 14% Egyptian Value Added Tax (VAT). Delivery fees are calculated transparently prior to checkout based on your Egyptian governorate.
+          </p>
+          <p>
+            For any legal, privacy, or consumer support inquiries, contact our Data Protection &amp; Compliance Officer at <strong>legal@niletimber.eg</strong> or call <strong>+20 2 2617 4420</strong>.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Clearly Labeled Pre-Footer AdSense Slot -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 w-full">
+    <div class="bg-linen/70 border border-stone/15 rounded-2xl p-2.5 text-center">
+      <span class="block text-[10px] uppercase tracking-[0.2em] text-stone/70 mb-1">Advertisement</span>
+      <div class="max-w-4xl mx-auto h-20 rounded-xl bg-white/85 border border-dashed border-stone/25 flex flex-col items-center justify-center px-4">
+        <p class="text-xs font-medium text-stone">Google AdSense Responsive Horizontal Unit</p>
+        <p class="text-[11px] text-stone/70">Balanced content-to-ad layout across retail &amp; trade pages</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Comprehensive Footer -->
+  <footer class="bg-walnut text-alabaster/80 border-t border-white/10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <!-- Brand -->
+        <div class="space-y-4">
+          <div class="flex items-center space-x-2.5">
+            <div class="w-9 h-9 rounded-xl bg-brass text-walnut flex items-center justify-center font-bold">NT</div>
+            <span class="font-serif text-xl font-bold text-white">NileTimber Home</span>
+          </div>
+          <p class="text-xs text-alabaster/70 leading-relaxed">
+            Handcrafted Damietta solid beech wood furniture for Egyptian homes, offices, and hospitality developments.
+          </p>
+          <p class="text-xs text-brass">New Cairo • Sheikh Zayed • New Damietta</p>
+        </div>
+
+        <!-- Shop Categories -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Furniture Catalog</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="filterAndGoShop('Living Room')" class="hover:text-brass transition">Living Room Sofas &amp; Chairs</button></li>
+            <li><button onclick="filterAndGoShop('Bedrooms')" class="hover:text-brass transition">Master Bedroom Sets</button></li>
+            <li><button onclick="filterAndGoShop('Dining Sets')" class="hover:text-brass transition">Dining Tables &amp; Buffets</button></li>
+            <li><button onclick="filterAndGoShop('Outdoor & Sahel')" class="hover:text-brass transition">Sahel &amp; Outdoor Lounges</button></li>
+          </ul>
+        </div>
+
+        <!-- Trade & Support -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Trade &amp; Showrooms</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="navigateTo('trade')" class="hover:text-brass transition">B2B &amp; Wholesale Program</button></li>
+            <li><button onclick="navigateTo('showrooms')" class="hover:text-brass transition">Cairo &amp; Damietta Showrooms</button></li>
+            <li><button onclick="navigateTo('showrooms')" class="hover:text-brass transition">Egypt Delivery &amp; 0% Installments</button></li>
+            <li><button onclick="navigateTo('about')" class="hover:text-brass transition">About Us &amp; Contact</button></li>
+          </ul>
+        </div>
+
+        <!-- Legal & Google Compliance -->
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-widest text-white mb-4">Policies &amp; Compliance</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><button onclick="navigateTo('legal')" class="hover:text-brass transition">Privacy Policy</button></li>
+            <li><button onclick="navigateTo('legal')" class="hover:text-brass transition">14-Day Return &amp; Refund Policy</button></li>
+            <li><button onclick="navigateTo('legal')" class="hover:text-brass transition">Terms of Service</button></li>
+            <li><button onclick="openCookieBanner()" class="hover:text-brass transition underline">Cookie Preferences</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 mt-10 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-xs text-alabaster/50 gap-4">
+        <p>&copy; 2026 NileTimber Furniture Trading &amp; Manufacturing S.A.E. All rights reserved.</p>
+        <p>Commercial Reg. 184920 • Egyptian Consumer Protection Compliant</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       PRODUCT QUICK-VIEW MODAL
+  ====================================================================== -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-walnut/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-stone/15 p-6 sm:p-8 relative">
+      <button onclick="closeProductModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-xl bg-alabaster hover:bg-linen text-walnut transition">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div id="product-modal-body">
+        <!-- Populated dynamically via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       SLIDE-OVER SHOPPING CART & CHECKOUT DRAWER
+  ====================================================================== -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <!-- Backdrop -->
+    <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-walnut/60 backdrop-blur-xs"></div>
+    
+    <!-- Drawer Panel -->
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-alabaster shadow-2xl flex flex-col border-l border-stone/15">
+      <div class="p-6 bg-white border-b border-stone/15 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-cognac"></i>
+          <h2 class="font-serif text-xl font-bold text-walnut">Your Furniture Cart</h2>
+        </div>
+        <button onclick="toggleCartDrawer(false)" class="p-2 rounded-xl hover:bg-linen text-walnut transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-grow overflow-y-auto p-6 space-y-4">
+        <!-- Populated via JS -->
+      </div>
+
+      <!-- Checkout Form View inside Drawer (Hidden until user clicks Proceed to Checkout) -->
+      <div id="checkout-panel" class="hidden flex-grow overflow-y-auto p-6 space-y-4 bg-white">
+        <button onclick="showCartList()" class="text-xs font-bold text-cognac hover:underline inline-flex items-center">
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5 mr-1"></i> Back to Cart
+        </button>
+        <h3 class="font-serif text-lg font-bold text-walnut">Egyptian Delivery &amp; Payment</h3>
+        <form id="checkout-form" onsubmit="completeOrder(event)" class="space-y-3 text-sm">
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1">Recipient Full Name *</label>
+            <input type="text" required placeholder="Full Name" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-stone/20 focus:outline-none focus:border-cognac" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1">Egyptian Mobile Number *</label>
+            <input type="tel" required placeholder="+20 10X XXX XXXX" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-stone/20 focus:outline-none focus:border-cognac" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1">Governorate *</label>
+            <select id="checkout-gov" onchange="updateCartTotals()" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-stone/20 focus:outline-none focus:border-cognac">
+              <option value="650">Greater Cairo &amp; Giza (650 EGP)</option>
+              <option value="1100">Alexandria &amp; North Coast (1,100 EGP)</option>
+              <option value="850">Delta &amp; Suez Canal Cities (850 EGP)</option>
+              <option value="1650">Upper Egypt &amp; Red Sea (1,650 EGP)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1">Street Address / Compound *</label>
+            <input type="text" required placeholder="Building, Street, District / Compound" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-stone/20 focus:outline-none focus:border-cognac" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-walnut mb-1">Payment Method *</label>
+            <select class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-stone/20 focus:outline-none focus:border-cognac">
+              <option>Cash / POS Card on Delivery</option>
+              <option>Online Credit / Debit Card (Meeza / Visa / MC)</option>
+              <option>0% Installments (ValU / CIB / NBE)</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-cognac hover:bg-cognac/90 text-white font-semibold text-sm transition shadow-md mt-2">
+            Confirm Order
+          </button>
+        </form>
+      </div>
+
+      <!-- Order Success Message inside Drawer -->
+      <div id="order-confirmed-panel" class="hidden flex-grow p-8 flex flex-col items-center justify-center text-center space-y-4 bg-white">
+        <div class="w-14 h-14 rounded-full bg-sage/15 text-sage flex items-center justify-center">
+          <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+        </div>
+        <h3 class="font-serif text-2xl font-bold text-walnut">Order Confirmed!</h3>
+        <p class="text-xs text-stone leading-relaxed">
+          Thank you for shopping with <strong>NileTimber Home</strong>. Our Cairo dispatch team will call you within 2 hours to schedule your white-glove delivery window.
+        </p>
+        <p id="order-ref-code" class="text-xs font-bold text-cognac bg-linen px-4 py-2 rounded-xl">Order Ref: #NT-88412</p>
+        <button onclick="resetAfterOrder()" class="px-6 py-3 rounded-xl bg-walnut text-white text-xs font-semibold">
+          Continue Browsing
+        </button>
+      </div>
+
+      <!-- Cart Footer Totals -->
+      <div id="cart-footer" class="p-6 bg-white border-t border-stone/15 space-y-3">
+        <div class="flex justify-between text-xs text-stone">
+          <span>Subtotal (incl. 14% VAT)</span>
+          <span id="cart-subtotal" class="font-semibold text-walnut">0 EGP</span>
+        </div>
+        <div class="flex justify-between text-xs text-stone">
+          <span>Estimated Delivery &amp; Assembly</span>
+          <span id="cart-shipping" class="font-semibold text-walnut">650 EGP</span>
+        </div>
+        <div class="flex justify-between text-base font-bold text-walnut pt-2 border-t border-stone/10">
+          <span>Total</span>
+          <span id="cart-total" class="font-serif text-xl text-cognac">0 EGP</span>
+        </div>
+        <button id="checkout-btn" onclick="openCheckoutPanel()" class="w-full py-3.5 rounded-xl bg-walnut hover:bg-cognac text-white font-semibold text-sm transition disabled:opacity-40 disabled:cursor-not-allowed">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification (Non-intrusive feedback) -->
+  <div id="toast-notification" class="fixed bottom-5 left-5 z-50 bg-walnut text-white px-5 py-3 rounded-2xl shadow-xl border border-white/15 text-xs font-medium flex items-center space-x-2.5 hidden">
+    <i data-lucide="check" class="w-4 h-4 text-brass"></i>
+    <span id="toast-text">Added to cart</span>
+  </div>
+
+  <!-- Cookie Consent Banner (GDPR & Google Ads/AdSense Compliant) -->
+  <div id="cookie-banner" class="fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-6 sm:bottom-6 sm:max-w-md z-50 bg-walnut text-alabaster p-6 rounded-3xl shadow-2xl border border-white/15 hidden">
+    <div class="flex items-start space-x-3">
+      <div class="w-9 h-9 rounded-xl bg-brass/20 text-brass flex items-center justify-center shrink-0 mt-0.5">
+        <i data-lucide="cookie" class="w-5 h-5"></i>
+      </div>
+      <div class="space-y-3">
+        <h3 class="font-serif text-base font-bold text-white">Cookie &amp; Privacy Notice</h3>
+        <p class="text-xs text-alabaster/80 leading-relaxed">
+          We use cookies to save your furniture cart, analyze site traffic, and support Google Ads/AdSense personalization. Review our 
+          <button onclick="navigateTo('legal')" class="underline text-brass hover:text-white">Privacy Policy</button>.
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button onclick="saveCookieConsent('all')" class="px-4 py-2 rounded-xl bg-cognac hover:bg-cognac/90 text-white text-xs font-semibold transition">
+            Accept All
+          </button>
+          <button onclick="saveCookieConsent('essential')" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition">
+            Essential Only
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT APPLICATION LOGIC -->
+  <script>
+    // Complete Egyptian Furniture Catalog with Architectural SVG Visual Generators
+    const furnitureCatalog = [
+      {
+        id: 'prod-1',
+        sku: 'NT-LV-101',
+        name: 'Maadi Curved 3-Seater Sofa',
+        category: 'Living Room',
+        price: 34500,
+        bestseller: true,
+        wood: 'Kiln-Dried Romanian Beech Wood',
+        upholstery: 'Stain-Resistant Belgian Bouclé (Terracotta / Ivory)',
+        dimensions: '235 cm W × 96 cm D × 78 cm H',
+        warranty: '5-Year Structural Frame & High-Density Foam Warranty',
+        leadTime: 'In Stock (3–5 Days Cairo Delivery)',
+        description: 'Sculpted for modern Egyptian reception areas, the Maadi Sofa combines a solid Damietta beech frame with soft-radius upholstery and 38-density orthopedic seat cushions.',
+        accentColor: '#B85D3B',
+        svgType: 'sofa'
+      },
+      {
+        id: 'prod-2',
+        sku: 'NT-DN-204',
+        name: 'Zamalek 8-Seat Oak & Travertine Dining Set',
+        category: 'Dining Sets',
+        price: 48900,
+        bestseller: true,
+        wood: 'Solid Natural Oak & Beech Legs',
+        upholstery: 'Honed Sinai Travertine Top + 8 Linen Chairs',
+        dimensions: '240 cm L × 105 cm W × 76 cm H',
+        warranty: '5-Year Structural & Stone Seal Warranty',
+        leadTime: 'In Stock (4–6 Days Delivery)',
+        description: 'A statement architectural dining table topped with sealed Egyptian travertine stone, paired with 8 ergonomic solid-beech dining chairs.',
+        accentColor: '#C49A5B',
+        svgType: 'dining'
+      },
+      {
+        id: 'prod-3',
+        sku: 'NT-BD-302',
+        name: 'Katameya King Upholstered Master Bed',
+        category: 'Bedrooms',
+        price: 26800,
+        bestseller: true,
+        wood: 'Solid Beech Frame + Orthopedic Slats',
+        upholstery: 'Oatmeal Heavy-Weave Linen',
+        dimensions: '215 cm L × 195 cm W × 125 cm Headboard H',
+        warranty: '5-Year Structural Warranty',
+        leadTime: 'In Stock (3–5 Days Delivery)',
+        description: 'Hotel-inspired wingback headboard engineered for standard 180×200 cm Egyptian mattresses, featuring silent beechwood slat support.',
+        accentColor: '#4A5D4E',
+        svgType: 'bed'
+      },
+      {
+        id: 'prod-4',
+        sku: 'NT-SL-405',
+        name: 'Ras El Hekma Teak & Rope Lounge Set',
+        category: 'Outdoor & Sahel',
+        price: 39200,
+        bestseller: true,
+        wood: 'Weather-Treated Teak & Powder-Coated Aluminum',
+        upholstery: 'UV & Salt-Resistant Olefin Cushions',
+        dimensions: '2-Seater + 2 Armchairs + Teak Coffee Table',
+        warranty: '3-Year Coastal Weather Resistance Guarantee',
+        leadTime: 'In Stock (5–7 Days North Coast / Cairo)',
+        description: 'Built specifically for North Coast humidity and salt air. Quick-dry foam cushions and marine-grade woven rope backrests.',
+        accentColor: '#B85D3B',
+        svgType: 'outdoor'
+      },
+      {
+        id: 'prod-5',
+        sku: 'NT-OF-501',
+        name: 'Smart Village Executive Walnut Desk',
+        category: 'Office & Commercial',
+        price: 18500,
+        bestseller: false,
+        wood: 'Natural American Walnut Veneer on Beech Core',
+        upholstery: 'Integrated Leather Desk Pad & Cable Tray',
+        dimensions: '180 cm W × 85 cm D × 75 cm H',
+        warranty: '5-Year Commercial Warranty',
+        leadTime: 'In Stock (3–5 Days Delivery)',
+        description: 'Designed for modern Cairo corporate offices and home studies, featuring concealed power/cable routing and soft-close drawers.',
+        accentColor: '#5E5953',
+        svgType: 'desk'
+      },
+      {
+        id: 'prod-6',
+        sku: 'NT-LV-109',
+        name: 'Heliopolis L-Shape Corner Sectional',
+        category: 'Living Room',
+        price: 42000,
+        bestseller: false,
+        wood: 'Kiln-Dried Romanian Beech Wood',
+        upholstery: 'Water-Repellent Warm Sand Chenille',
+        dimensions: '295 cm × 210 cm × 82 cm H',
+        warranty: '5-Year Structural Warranty',
+        leadTime: 'Made to Order (18–22 Days)',
+        description: 'Generous family corner sofa available in left- or right-hand chaise orientation to fit open Egyptian living rooms.',
+        accentColor: '#4A5D4E',
+        svgType: 'sofa'
+      },
+      {
+        id: 'prod-7',
+        sku: 'NT-BD-310',
+        name: 'Zayed Fluted Oak 4-Door Wardrobe',
+        category: 'Bedrooms',
+        price: 33400,
+        bestseller: false,
+        wood: 'Beech Frame + Fluted Natural Oak Doors',
+        upholstery: 'Brushed Brass Handles & Soft-Close Hinges',
+        dimensions: '220 cm W × 62 cm D × 235 cm H',
+        warranty: '5-Year Hardware & Frame Warranty',
+        leadTime: 'Made to Order (20–24 Days)',
+        description: 'Floor-to-ceiling storage solution with internal LED sensor lighting, velvet-lined jewelry drawer, and double hanging rails.',
+        accentColor: '#C49A5B',
+        svgType: 'wardrobe'
+      },
+      {
+        id: 'prod-8',
+        sku: 'NT-LV-115',
+        name: 'Giza Bouclé Accent Lounge Chair',
+        category: 'Living Room',
+        price: 11900,
+        bestseller: false,
+        wood: 'Exposed Solid Beech Frame',
+        upholstery: 'Cream Textured Bouclé',
+        dimensions: '76 cm W × 80 cm D × 74 cm H',
+        warranty: '5-Year Structural Warranty',
+        leadTime: 'In Stock (3–5 Days Delivery)',
+        description: 'Compact, sculpted reading armchair ideal for pairing alongside main reception sofas or master bedroom corners.',
+        accentColor: '#B85D3B',
+        svgType: 'chair'
+      },
+      {
+        id: 'prod-9',
+        sku: 'NT-DN-211',
+        name: 'Alexandria Fluted Buffet Sideboard',
+        category: 'Dining Sets',
+        price: 19400,
+        bestseller: false,
+        wood: 'Solid Beech Base & Oak Veneer',
+        upholstery: 'Galala Marble Top',
+        dimensions: '180 cm W × 48 cm D × 84 cm H',
+        warranty: '5-Year Structural Warranty',
+        leadTime: 'In Stock (3–5 Days Delivery)',
+        description: 'Sleek dining room storage credenza featuring four soft-close fluted doors and an Egyptian Galala marble serving top.',
+        accentColor: '#4A5D4E',
+        svgType: 'desk'
+      }
+    ];
+
+    // State
+    let selectedCategory = 'All';
+    let cart = [];
+
+    // Generate clean architectural vector illustration per product type
+    function getProductSVG(type, accent = '#B85D3B') {
+      const shapes = {
+        sofa: `
+          <rect x="35" y="65" width="170" height="40" rx="14" fill="${accent}"/>
+          <rect x="40" y="92" width="78" height="22" rx="8" fill="${accent}" fill-opacity="0.85"/>
+          <rect x="122" y="92" width="78" height="22" rx="8" fill="${accent}" fill-opacity="0.85"/>
+          <rect x="28" y="80" width="18" height="36" rx="8" fill="#1E1C1A" fill-opacity="0.25"/>
+          <rect x="194" y="80" width="18" height="36" rx="8" fill="#1E1C1A" fill-opacity="0.25"/>
+          <rect x="34" y="114" width="172" height="7" rx="3.5" fill="#C49A5B"/>
+          <path d="M48 121L44 136M192 121L196 136" stroke="#C49A5B" stroke-width="4" stroke-linecap="round"/>
+        `,
+        dining: `
+          <rect x="42" y="76" width="156" height="10" rx="5" fill="#FAF8F5" stroke="#D5CEC2" stroke-width="2"/>
+          <path d="M68 86L58 134M172 86L182 134" stroke="#C49A5B" stroke-width="5" stroke-linecap="round"/>
+          <rect x="24" y="68" width="14" height="42" rx="5" fill="${accent}"/>
+          <rect x="24" y="96" width="26" height="10" rx="4" fill="${accent}"/>
+          <path d="M28 106V134M46 106V134" stroke="#1E1C1A" stroke-width="3" stroke-linecap="round"/>
+          <rect x="202" y="68" width="14" height="42" rx="5" fill="${accent}"/>
+          <rect x="190" y="96" width="26" height="10" rx="4" fill="${accent}"/>
+          <path d="M194 106V134M212 106V134" stroke="#1E1C1A" stroke-width="3" stroke-linecap="round"/>
+        `,
+        bed: `
+          <rect x="44" y="46" width="152" height="54" rx="14" fill="${accent}"/>
+          <rect x="58" y="68" width="54" height="22" rx="7" fill="#FAF8F5"/>
+          <rect x="128" y="68" width="54" height="22" rx="7" fill="#FAF8F5"/>
+          <rect x="38" y="92" width="164" height="26" rx="8" fill="#E8E1D5"/>
+          <rect x="36" y="114" width="168" height="9" rx="4" fill="#C49A5B"/>
+          <path d="M50 123V136M190 123V136" stroke="#C49A5B" stroke-width="4" stroke-linecap="round"/>
+        `,
+        outdoor: `
+          <path d="M48 64C48 52 192 52 192 64L184 98H56L48 64Z" fill="${accent}" fill-opacity="0.2" stroke="${accent}" stroke-width="3"/>
+          <rect x="52" y="94" width="136" height="20" rx="8" fill="#FAF8F5"/>
+          <rect x="46" y="112" width="148" height="8" rx="4" fill="#C49A5B"/>
+          <path d="M60 120L54 136M180 120L186 136" stroke="#1E1C1A" stroke-width="3.5" stroke-linecap="round"/>
+        `,
+        desk: `
+          <rect x="36" y="72" width="168" height="10" rx="4" fill="#C49A5B"/>
+          <rect x="44" y="82" width="46" height="34" rx="6" fill="${accent}"/>
+          <rect x="150" y="82" width="46" height="34" rx="6" fill="${accent}"/>
+          <path d="M52 116V136M82 116V136M158 116V136M188 116V136" stroke="#1E1C1A" stroke-width="3.5" stroke-linecap="round"/>
+        `,
+        wardrobe: `
+          <rect x="56" y="32" width="128" height="96" rx="10" fill="#C49A5B"/>
+          <rect x="62" y="38" width="56" height="84" rx="4" fill="#FAF8F5"/>
+          <rect x="122" y="38" width="56" height="84" rx="4" fill="#FAF8F5"/>
+          <path d="M112 72V90M128 72V90" stroke="${accent}" stroke-width="3" stroke-linecap="round"/>
+          <path d="M68 128V138M172 128V138" stroke="#1E1C1A" stroke-width="4" stroke-linecap="round"/>
+        `,
+        chair: `
+          <rect x="74" y="56" width="92" height="44" rx="20" fill="${accent}"/>
+          <rect x="70" y="92" width="100" height="22" rx="10" fill="${accent}" fill-opacity="0.88"/>
+          <path d="M84 114L76 136M156 114L164 136" stroke="#C49A5B" stroke-width="4.5" stroke-linecap="round"/>
+        `
+      };
+
+      return `
+        <svg class="w-full h-44" viewBox="0 0 240 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="120" cy="138" rx="82" ry="6" fill="#1E1C1A" fill-opacity="0.08"/>
+          ${shapes[type] || shapes.sofa}
+        </svg>
+      `;
+    }
+
+    // SPA View Navigation
+    function navigateTo(viewId) {
+      document.querySelectorAll('.app-view').forEach(sec => sec.classList.add('hidden'));
+      const target = document.getElementById(`view-${viewId}`);
+      if (target) target.classList.remove('hidden');
+
+      document.querySelectorAll('.nav-link, .mobile-nav-link').forEach(btn => {
+        if (btn.dataset.nav === viewId) {
+          btn.classList.add('bg-walnut', 'text-white');
+          btn.classList.remove('text-walnut', 'hover:bg-linen');
+        } else {
+          btn.classList.remove('bg-walnut', 'text-white');
+          btn.classList.add('text-walnut', 'hover:bg-linen');
         }
+      });
 
-        function navigateTo(pageId) {
-            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
-            const target = document.getElementById('page-' + pageId);
-            if (target) target.classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
-            document.querySelectorAll('.nav-btn').forEach(btn => {
-                if (btn.dataset.nav === pageId) {
-                    btn.style.backgroundColor = '#ea580c';
-                    btn.classList.add('text-white');
-                    btn.classList.remove('text-slate-700', 'hover:bg-slate-100');
-                } else {
-                    btn.style.backgroundColor = 'transparent';
-                    btn.classList.remove('text-white');
-                    btn.classList.add('text-slate-700', 'hover:bg-slate-100');
-                }
-            });
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
 
-            document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
-                if (btn.dataset.nav === pageId) {
-                    btn.style.backgroundColor = '#ea580c';
-                    btn.classList.add('text-white');
-                    btn.classList.remove('text-slate-700', 'hover:bg-slate-100');
-                } else {
-                    btn.style.backgroundColor = 'transparent';
-                    btn.classList.remove('text-white');
-                    btn.classList.add('text-slate-700', 'hover:bg-slate-100');
-                }
-            });
+    function filterAndGoShop(category) {
+      selectedCategory = category;
+      navigateTo('shop');
+      updateCategoryPills();
+      renderCatalog();
+    }
 
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+    function setCatalogCategory(category) {
+      selectedCategory = category;
+      updateCategoryPills();
+      renderCatalog();
+    }
+
+    function updateCategoryPills() {
+      document.querySelectorAll('.cat-pill').forEach(pill => {
+        if (pill.dataset.cat === selectedCategory) {
+          pill.classList.add('bg-walnut', 'text-white');
+          pill.classList.remove('bg-alabaster', 'text-walnut');
+        } else {
+          pill.classList.remove('bg-walnut', 'text-white');
+          pill.classList.add('bg-alabaster', 'text-walnut');
         }
+      });
+    }
 
-        function toggleMobileMenu() {
-            document.getElementById('mobile-menu').classList.toggle('hidden');
+    // Build Product Card HTML
+    function buildProductCard(item) {
+      const monthlyInstallment = Math.round(item.price / 12).toLocaleString('en-US');
+      return `
+        <div class="bg-white rounded-3xl border border-stone/10 overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between group">
+          <div>
+            <div onclick="openProductModal('${item.id}')" class="cursor-pointer bg-linen/60 p-5 relative overflow-hidden">
+              <span class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-white text-walnut border border-stone/10">
+                ${item.category}
+              </span>
+              <div class="mt-2 group-hover:scale-105 transition duration-300">
+                ${getProductSVG(item.svgType, item.accentColor)}
+              </div>
+            </div>
+            <div class="p-6 space-y-2">
+              <div class="flex items-center justify-between text-[11px] text-stone">
+                <span>SKU: ${item.sku}</span>
+                <span class="text-sage font-semibold">Solid Beech Frame</span>
+              </div>
+              <h3 onclick="openProductModal('${item.id}')" class="cursor-pointer font-serif text-lg font-bold text-walnut group-hover:text-cognac transition leading-snug">
+                ${item.name}
+              </h3>
+              <p class="text-xs text-stone line-clamp-2 leading-relaxed">${item.description}</p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-stone/10 space-y-3">
+            <div>
+              <span class="font-serif text-xl font-bold text-walnut block">${item.price.toLocaleString('en-US')} EGP</span>
+              <span class="text-[11px] text-stone">Or ${monthlyInstallment} EGP/mo (0% ValU / Bank)</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="openProductModal('${item.id}')" class="px-3 py-2.5 rounded-xl bg-alabaster hover:bg-linen text-walnut border border-stone/15 text-xs font-semibold transition">
+                Specs &amp; Size
+              </button>
+              <button onclick="addToCart('${item.id}')" class="px-3 py-2.5 rounded-xl bg-walnut hover:bg-cognac text-white text-xs font-semibold transition">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Render Bestsellers on Home Page
+    function renderHomeBestsellers() {
+      const container = document.getElementById('home-bestsellers-grid');
+      if (!container) return;
+      const bestsellers = furnitureCatalog.filter(p => p.bestseller);
+      container.innerHTML = bestsellers.map(buildProductCard).join('');
+    }
+
+    // Render Filtered Shop Catalog
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      if (!grid) return;
+
+      const searchTerm = (document.getElementById('catalog-search')?.value || '').toLowerCase();
+      const priceFilter = document.getElementById('catalog-price')?.value || 'all';
+      const sortOrder = document.getElementById('catalog-sort')?.value || 'featured';
+
+      let items = furnitureCatalog.filter(item => {
+        const matchesCat = selectedCategory === 'All' || item.category === selectedCategory;
+        const matchesSearch = item.name.toLowerCase().includes(searchTerm) || 
+                              item.description.toLowerCase().includes(searchTerm) ||
+                              item.wood.toLowerCase().includes(searchTerm);
+        let matchesPrice = true;
+        if (priceFilter === 'under-20000') matchesPrice = item.price < 20000;
+        if (priceFilter === '20000-40000') matchesPrice = item.price >= 20000 && item.price <= 40000;
+        if (priceFilter === 'above-40000') matchesPrice = item.price > 40000;
+
+        return matchesCat && matchesSearch && matchesPrice;
+      });
+
+      if (sortOrder === 'price-asc') items.sort((a, b) => a.price - b.price);
+      if (sortOrder === 'price-desc') items.sort((a, b) => b.price - a.price);
+
+      if (items.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-3xl p-12 text-center border border-stone/10">
+            <p class="font-serif text-xl font-bold text-walnut">No matching furniture pieces found</p>
+            <p class="text-sm text-stone mt-1">Try resetting your category or price filter.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items.map(buildProductCard).join('');
+    }
+
+    // Product Quick-View Modal
+    function openProductModal(productId) {
+      const item = furnitureCatalog.find(p => p.id === productId);
+      if (!item) return;
+
+      const modal = document.getElementById('product-modal');
+      const body = document.getElementById('product-modal-body');
+
+      body.innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-5 bg-linen rounded-2xl p-6 flex flex-col items-center justify-center">
+            ${getProductSVG(item.svgType, item.accentColor)}
+            <span class="text-xs text-stone mt-3">Handcrafted in New Damietta, Egypt</span>
+          </div>
+          <div class="md:col-span-7 space-y-4">
+            <div class="flex items-center space-x-2">
+              <span class="px-3 py-1 rounded-full bg-cognac/15 text-cognac text-xs font-bold">${item.category}</span>
+              <span class="text-xs text-stone">SKU: ${item.sku}</span>
+            </div>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-walnut">${item.name}</h2>
+            <p class="font-serif text-2xl font-bold text-cognac">${item.price.toLocaleString('en-US')} EGP <span class="text-xs font-sans font-normal text-stone">(incl. 14% VAT)</span></p>
+            <p class="text-sm text-stone leading-relaxed">${item.description}</p>
+
+            <div class="bg-alabaster p-4 rounded-2xl border border-stone/10 space-y-2 text-xs">
+              <p><strong class="text-walnut">Frame Material:</strong> ${item.wood}</p>
+              <p><strong class="text-walnut">Finish / Upholstery:</strong> ${item.upholstery}</p>
+              <p><strong class="text-walnut">Dimensions:</strong> ${item.dimensions}</p>
+              <p><strong class="text-walnut">Warranty:</strong> ${item.warranty}</p>
+              <p><strong class="text-walnut">Availability:</strong> <span class="text-sage font-semibold">${item.leadTime}</span></p>
+            </div>
+
+            <div class="flex flex-wrap gap-3 pt-2">
+              <button onclick="addToCart('${item.id}'); closeProductModal();" class="flex-1 px-5 py-3.5 rounded-xl bg-walnut hover:bg-cognac text-white font-semibold text-sm transition">
+                Add to Cart
+              </button>
+              <button onclick="closeProductModal(); navigateTo('trade');" class="px-5 py-3.5 rounded-xl bg-linen hover:bg-stone/20 text-walnut font-semibold text-sm transition">
+                Bulk / B2B Quote
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      lucide.createIcons();
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById('product-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Shopping Cart Logic
+    function addToCart(productId) {
+      const item = furnitureCatalog.find(p => p.id === productId);
+      if (!item) return;
+
+      const existing = cart.find(c => c.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...item, qty: 1 });
+      }
+
+      updateCartUI();
+      showToast(`Added "${item.name}" to your cart`);
+    }
+
+    function changeCartQty(productId, delta) {
+      const idx = cart.findIndex(c => c.id === productId);
+      if (idx === -1) return;
+
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) {
+        cart.splice(idx, 1);
+      }
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById('cart-badge');
+      const container = document.getElementById('cart-items-container');
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      badge.textContent = totalItems;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-linen text-stone flex items-center justify-center">
+              <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+            </div>
+            <p class="font-serif text-lg font-bold text-walnut">Your cart is empty</p>
+            <p class="text-xs text-stone max-w-xs">Browse our Damietta solid beech furniture collection to add items.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = cart.map(item => `
+          <div class="bg-white p-4 rounded-2xl border border-stone/10 flex items-center justify-between gap-3">
+            <div class="space-y-1">
+              <h4 class="font-serif text-sm font-bold text-walnut">${item.name}</h4>
+              <p class="text-xs text-cognac font-semibold">${item.price.toLocaleString('en-US')} EGP</p>
+            </div>
+            <div class="flex items-center space-x-2 bg-alabaster px-2.5 py-1.5 rounded-xl border border-stone/15">
+              <button onclick="changeCartQty('${item.id}', -1)" class="w-6 h-6 rounded-lg hover:bg-linen font-bold text-walnut">-</button>
+              <span class="text-xs font-bold w-5 text-center">${item.qty}</span>
+              <button onclick="changeCartQty('${item.id}', 1)" class="w-6 h-6 rounded-lg hover:bg-linen font-bold text-walnut">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      updateCartTotals();
+      lucide.createIcons();
+    }
+
+    function updateCartTotals() {
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      const govSelect = document.getElementById('checkout-gov');
+      let shipping = govSelect ? parseInt(govSelect.value, 10) : 650;
+
+      if (subtotal === 0) shipping = 0;
+      else if (subtotal >= 45000 && shipping === 650) shipping = 0;
+
+      const total = subtotal + shipping;
+
+      document.getElementById('cart-subtotal').textContent = `${subtotal.toLocaleString('en-US')} EGP`;
+      document.getElementById('cart-shipping').textContent = shipping === 0 && subtotal > 0 ? 'FREE' : `${shipping.toLocaleString('en-US')} EGP`;
+      document.getElementById('cart-total').textContent = `${total.toLocaleString('en-US')} EGP`;
+
+      const checkoutBtn = document.getElementById('checkout-btn');
+      if (checkoutBtn) checkoutBtn.disabled = cart.length === 0;
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cart-drawer');
+      if (open) {
+        drawer.classList.remove('hidden');
+        showCartList();
+      } else {
+        drawer.classList.add('hidden');
+      }
+    }
+
+    function openCheckoutPanel() {
+      document.getElementById('cart-items-container').classList.add('hidden');
+      document.getElementById('checkout-btn').classList.add('hidden');
+      document.getElementById('checkout-panel').classList.remove('hidden');
+    }
+
+    function showCartList() {
+      document.getElementById('checkout-panel').classList.add('hidden');
+      document.getElementById('order-confirmed-panel').classList.add('hidden');
+      document.getElementById('cart-items-container').classList.remove('hidden');
+      document.getElementById('cart-footer').classList.remove('hidden');
+      document.getElementById('checkout-btn').classList.remove('hidden');
+    }
+
+    function completeOrder(e) {
+      e.preventDefault();
+      const refNum = Math.floor(10000 + Math.random() * 90000);
+      document.getElementById('order-ref-code').textContent = `Order Ref: #NT-${refNum}`;
+      document.getElementById('checkout-panel').classList.add('hidden');
+      document.getElementById('cart-footer').classList.add('hidden');
+      document.getElementById('order-confirmed-panel').classList.remove('hidden');
+      cart = [];
+      updateCartUI();
+      lucide.createIcons();
+    }
+
+    function resetAfterOrder() {
+      toggleCartDrawer(false);
+      showCartList();
+    }
+
+    // Form Handlers
+    function handleB2BSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      const msg = document.getElementById('b2b-success');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 7000);
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      const msg = document.getElementById('contact-success');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 6000);
+    }
+
+    // Toast Helper
+    function showToast(text) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-text').textContent = text;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3000);
+    }
+
+    // Cookie Consent Management
+    function checkCookieConsent() {
+      try {
+        if (!localStorage.getItem('niletimber_cookie_consent')) {
+          document.getElementById('cookie-banner').classList.remove('hidden');
         }
+      } catch (e) {
+        document.getElementById('cookie-banner').classList.remove('hidden');
+      }
+    }
 
-        function selectBrandAndBook(brandName) {
-            navigateTo('home');
-            const brandInput = document.getElementById('applianceBrand');
-            if (brandInput) brandInput.value = brandName;
-            setTimeout(() => {
-                const formEl = document.getElementById('booking-form-section');
-                if (formEl) {
-                    formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    document.getElementById('customerName').focus();
-                }
-            }, 150);
-        }
+    function saveCookieConsent(choice) {
+      try {
+        localStorage.setItem('niletimber_cookie_consent', choice);
+      } catch (e) {}
+      document.getElementById('cookie-banner').classList.add('hidden');
+    }
 
-        function selectApplianceAndScroll(applianceName) {
-            const appSelect = document.getElementById('applianceType');
-            if (appSelect) appSelect.value = applianceName;
-            const formEl = document.getElementById('booking-form-section');
-            if (formEl) {
-                formEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                document.getElementById('customerName').focus();
-            }
-        }
+    function openCookieBanner() {
+      document.getElementById('cookie-banner').classList.remove('hidden');
+    }
 
-        function showToast(message, isSuccess = false) {
-            const toastBox = document.getElementById('toast-box');
-            const toastContent = document.getElementById('toast-content');
-            const toastIcon = document.getElementById('toast-icon');
-            const toastMessage = document.getElementById('toast-message');
-            toastMessage.textContent = message;
-
-            if (isSuccess) {
-                toastContent.className = 'bg-emerald-700 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3';
-                toastIcon.className = 'fa-solid fa-circle-check text-2xl text-emerald-300';
-            } else {
-                toastContent.className = 'bg-red-600 text-white px-5 py-4 rounded-2xl shadow-2xl flex items-center gap-3';
-                toastIcon.className = 'fa-solid fa-circle-exclamation text-2xl';
-            }
-            toastBox.classList.remove('hidden');
-            setTimeout(() => toastBox.classList.add('hidden'), 4000);
-        }
-
-        // Submit Booking Form WITHOUT showing 19387 or site brand name in message
-        function submitToWhatsApp(event) {
-            event.preventDefault();
-            const name = document.getElementById('customerName').value.trim();
-            const phone = document.getElementById('customerPhone').value.trim();
-            const address = document.getElementById('customerAddress').value.trim();
-            const appliance = document.getElementById('applianceType').value;
-            const brand = document.getElementById('applianceBrand').value.trim();
-            const fault = document.getElementById('faultDescription').value.trim() || 'لم يتم تحديد تفاصيل إضافية';
-
-            if (!name || !phone || !address || !brand) {
-                showToast('يرجى إدخال الاسم ورقم الهاتف والعنوان وماركة الجهاز.');
-                return;
-            }
-
-            const whatsappMessage = [
-                'طلب حجز موعد صيانة منزلية',
-                '----------------------------------',
-                `الاسم بالكامل: ${name}`,
-                `رقم الهاتف: ${phone}`,
-                `العنوان / المنطقة: ${address}`,
-                `نوع الجهاز: ${appliance}`,
-                `ماركة الجهاز: ${brand}`,
-                `وصف العطل: ${fault}`,
-                '----------------------------------',
-                'يرجى تأكيد موعد زيارة الفني.'
-            ].join('\n');
-
-            const whatsappNumber = '201102670999';
-            const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
-
-            showToast('جاري تحويل بيانات الحجز لتأكيد الموعد...', true);
-            setTimeout(() => {
-                window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
-            }, 400);
-        }
-
-        window.onload = function() {
-            renderBrands();
-        };
-    </script>
+    // Initialize App
+    window.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      renderHomeBestsellers();
+      renderCatalog();
+      updateCartUI();
+      navigateTo('home');
+      checkCookieConsent();
+    });
+  </script>
 </body>
 </html>
